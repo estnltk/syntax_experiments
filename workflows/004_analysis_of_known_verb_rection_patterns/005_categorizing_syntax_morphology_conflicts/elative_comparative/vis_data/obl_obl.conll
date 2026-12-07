@@ -1,0 +1,20 @@
+1	Kui	kui	J	J	_	3	mark	_	_
+2	sa	sina	P	P	sg=sg|n=n	3	nsubj	_	_
+3	sõidad	sõitma	V	V	d=d	15	advcl	_	_
+4	puhkusele	puhkus	S	S	sg=sg|all=all	5	nmod	_	_
+5	lootuses	lootus	S	S	sg=sg|in=in	3	obl	_	_
+6	üle	üle	D	D	_	7	compound:prt	_	_
+7	saada	saama	V	V	da=da	3	xcomp	_	_
+8	stressist	stress	S	S	sg=sg|el=el	7	obj	_	_
+9	ja	ja	J	J	_	10	cc	_	_
+10	leida	leidma	V	V	da=da	3	conj	_	_
+11	oma	oma	P	P	sg=sg|g=g	12	nmod	_	_
+12	probleemidele	probleem	S	S	pl=pl|all=all	10	obj	_	_
+13	lahendus	lahendus	S	S	sg=sg|n=n	10	obl	_	_
+14	,	,	Z	Z	_	3	punct	_	_
+15	vali	valima	V	V	o=o	0	root	_	_
+16	tavalisest	tavaline	A	A	sg=sg|el=el	15	obl	_	_
+17	põhjalikumalt	põhjalikum	C	C	sg=sg|abl=abl	15	obl	_	_
+18	puhkuskohta	puhkuskoht	S	S	adt=adt	15	obj	_	_
+19	.	.	Z	Z	_	15	punct	_	_
+

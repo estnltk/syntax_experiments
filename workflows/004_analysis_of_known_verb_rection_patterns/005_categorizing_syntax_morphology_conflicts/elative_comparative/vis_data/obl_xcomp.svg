@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="454.9" height="198" viewBox="0 0 454.9 198" font-family="Arial, Helvetica, &#x27;Liberation Sans&#x27;, sans-serif" class="dependency-tree">
+<rect width="100%" height="100%" fill="white"/>
+<g transform="translate(61.1,0)">
+<rect class="highlight-box" x="174.1" y="136" width="183.9" height="52" rx="4" fill="#ffe3c2" stroke="#d9480f" stroke-width="1"/>
+<g class="arc" data-head="6" data-dependent="7"><path d="M69,135 V113 H125.1 V127" fill="none" stroke="#8a8a8a" stroke-width="1"/><polygon points="120.1,127 130.1,127 125.1,135" fill="#8a8a8a"/></g>
+<g class="arc" data-head="6" data-dependent="10"><path d="M45,135 V47 H371.9 V127" fill="none" stroke="#8a8a8a" stroke-width="1"/><polygon points="366.9,127 376.9,127 371.9,135" fill="#8a8a8a"/></g>
+<g class="arc context" data-head="6" data-dependent="8"><path d="M61,135 V91 H218.4 V127" fill="none" stroke="#1c7ed6" stroke-width="2.2" stroke-dasharray="5,3"/><polygon points="213.4,127 223.4,127 218.4,135" fill="#1c7ed6"/></g>
+<g class="arc context" data-head="6" data-dependent="9"><path d="M53,135 V69 H312.4 V127" fill="none" stroke="#1c7ed6" stroke-width="2.2" stroke-dasharray="5,3"/><polygon points="307.4,127 317.4,127 312.4,135" fill="#1c7ed6"/></g>
+<g class="arc root" data-dependent="6"><path d="M37,25 V127" fill="none" stroke="#8a8a8a" stroke-width="1"/><polygon points="32,127 42,127 37,135" fill="#8a8a8a"/></g>
+<text class="root-label" x="37" y="21" text-anchor="middle" font-size="11" fill="#6b6b6b">root</text>
+<g class="label"><rect x="81.9" y="106.5" width="30.3" height="13" fill="white"/><text x="97.1" y="116.8" text-anchor="middle" font-size="11" fill="#6b6b6b">nsubj</text></g>
+<g class="label"><rect x="193" y="40.5" width="30.9" height="13" fill="white"/><text x="208.5" y="50.9" text-anchor="middle" font-size="11" fill="#6b6b6b">punct</text></g>
+<g class="label"><rect x="130.4" y="84.5" width="18.7" height="13" fill="white"/><text x="139.7" y="94.8" text-anchor="middle" font-size="11" fill="#1c7ed6" font-weight="bold">obl</text></g>
+<g class="label"><rect x="164.5" y="62.5" width="36.4" height="13" fill="white"/><text x="182.7" y="72.8" text-anchor="middle" font-size="11" fill="#1c7ed6" font-weight="bold">xcomp</text></g>
+<text class="gap" x="14" y="153" text-anchor="middle" font-size="14" fill="#6b6b6b">…</text>
+<text class="word" x="53" y="153" text-anchor="middle" font-size="14" fill="#222">teeb</text>
+<text class="row" x="53" y="168" text-anchor="middle" font-size="11" fill="#6b6b6b">V</text>
+<text class="row" x="53" y="183" text-anchor="middle" font-size="11" fill="#6b6b6b">{&#x27;b&#x27;: &#x27;b&#x27;}</text>
+<text class="word" x="125.1" y="153" text-anchor="middle" font-size="14" fill="#222">sind</text>
+<text class="row" x="125.1" y="168" text-anchor="middle" font-size="11" fill="#6b6b6b">P</text>
+<text class="row" x="125.1" y="183" text-anchor="middle" font-size="11" fill="#6b6b6b">{&#x27;sg&#x27;: &#x27;sg&#x27;, &#x27;p&#x27;: &#x27;p&#x27;}</text>
+<text class="word" x="218.4" y="153" text-anchor="middle" font-size="14" fill="#222" font-weight="bold">teistest</text>
+<text class="row" x="218.4" y="168" text-anchor="middle" font-size="11" fill="#6b6b6b">P</text>
+<text class="row" x="218.4" y="183" text-anchor="middle" font-size="11" fill="#6b6b6b">{&#x27;pl&#x27;: &#x27;pl&#x27;, &#x27;el&#x27;: &#x27;el&#x27;}</text>
+<text class="word" x="312.4" y="153" text-anchor="middle" font-size="14" fill="#222" font-weight="bold">kehvemaks</text>
+<text class="row" x="312.4" y="168" text-anchor="middle" font-size="11" fill="#6b6b6b">C</text>
+<text class="row" x="312.4" y="183" text-anchor="middle" font-size="11" fill="#6b6b6b">{&#x27;sg&#x27;: &#x27;sg&#x27;, &#x27;tr&#x27;: &#x27;tr&#x27;}</text>
+<text class="word" x="371.9" y="153" text-anchor="middle" font-size="14" fill="#222">?</text>
+<text class="row" x="371.9" y="168" text-anchor="middle" font-size="11" fill="#6b6b6b">Z</text>
+<text class="row" x="371.9" y="183" text-anchor="middle" font-size="11" fill="#6b6b6b">-</text>
+</g>
+<text class="row-label" x="49.1" y="168" text-anchor="end" font-size="11" font-style="italic" fill="#6b6b6b">upostag</text>
+<text class="row-label" x="49.1" y="183" text-anchor="end" font-size="11" font-style="italic" fill="#6b6b6b">feats</text>
+</svg>

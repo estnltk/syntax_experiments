@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="664.4" height="242" viewBox="0 0 664.4 242" font-family="Arial, Helvetica, &#x27;Liberation Sans&#x27;, sans-serif" class="dependency-tree">
+<rect width="100%" height="100%" fill="white"/>
+<g transform="translate(61.1,0)">
+<rect class="highlight-box" x="140.6" y="180" width="182.7" height="52" rx="4" fill="#ffe3c2" stroke="#d9480f" stroke-width="1"/>
+<g class="arc" data-head="11" data-dependent="5"><path d="M557.2,179 V47 H39.4 V171" fill="none" stroke="#8a8a8a" stroke-width="1"/><polygon points="34.4,171 44.4,171 39.4,179" fill="#8a8a8a"/></g>
+<g class="arc" data-head="11" data-dependent="6"><path d="M549.2,179 V69 H94.6 V171" fill="none" stroke="#8a8a8a" stroke-width="1"/><polygon points="89.6,171 99.6,171 94.6,179" fill="#8a8a8a"/></g>
+<g class="arc" data-head="11" data-dependent="9"><path d="M525.2,179 V135 H380 V171" fill="none" stroke="#8a8a8a" stroke-width="1"/><polygon points="375,171 385,171 380,179" fill="#8a8a8a"/></g>
+<g class="arc" data-head="11" data-dependent="10"><path d="M517.2,179 V157 H471.9 V171" fill="none" stroke="#8a8a8a" stroke-width="1"/><polygon points="466.9,171 476.9,171 471.9,179" fill="#8a8a8a"/></g>
+<g class="arc context" data-head="11" data-dependent="7"><path d="M541.2,179 V91 H188 V171" fill="none" stroke="#1c7ed6" stroke-width="2.2" stroke-dasharray="5,3"/><polygon points="183,171 193,171 188,179" fill="#1c7ed6"/></g>
+<g class="arc context" data-head="11" data-dependent="8"><path d="M533.2,179 V113 H281.4 V171" fill="none" stroke="#1c7ed6" stroke-width="2.2" stroke-dasharray="5,3"/><polygon points="276.4,171 286.4,171 281.4,179" fill="#1c7ed6"/></g>
+<g class="label"><rect x="282.8" y="40.5" width="30.9" height="13" fill="white"/><text x="298.3" y="50.9" text-anchor="middle" font-size="11" fill="#6b6b6b">punct</text></g>
+<g class="label"><rect x="312.6" y="62.5" width="18.7" height="13" fill="white"/><text x="321.9" y="72.8" text-anchor="middle" font-size="11" fill="#6b6b6b">obj</text></g>
+<g class="label"><rect x="443.3" y="128.5" width="18.7" height="13" fill="white"/><text x="452.6" y="138.8" text-anchor="middle" font-size="11" fill="#6b6b6b">obj</text></g>
+<g class="label"><rect x="483.7" y="150.5" width="21.7" height="13" fill="white"/><text x="494.6" y="160.8" text-anchor="middle" font-size="11" fill="#6b6b6b">aux</text></g>
+<g class="label"><rect x="355.3" y="84.5" width="18.7" height="13" fill="white"/><text x="364.6" y="94.8" text-anchor="middle" font-size="11" fill="#1c7ed6" font-weight="bold">obl</text></g>
+<g class="label"><rect x="392.1" y="106.5" width="30.3" height="13" fill="white"/><text x="407.3" y="116.8" text-anchor="middle" font-size="11" fill="#1c7ed6" font-weight="bold">nsubj</text></g>
+<text class="gap" x="14" y="197" text-anchor="middle" font-size="14" fill="#6b6b6b">…</text>
+<text class="word" x="39.4" y="197" text-anchor="middle" font-size="14" fill="#222">,</text>
+<text class="row" x="39.4" y="212" text-anchor="middle" font-size="11" fill="#6b6b6b">Z</text>
+<text class="row" x="39.4" y="227" text-anchor="middle" font-size="11" fill="#6b6b6b">-</text>
+<text class="word" x="94.6" y="197" text-anchor="middle" font-size="14" fill="#222">mida</text>
+<text class="row" x="94.6" y="212" text-anchor="middle" font-size="11" fill="#6b6b6b">P</text>
+<text class="row" x="94.6" y="227" text-anchor="middle" font-size="11" fill="#6b6b6b">{&#x27;pl&#x27;: &#x27;pl&#x27;, &#x27;p&#x27;: &#x27;p&#x27;}</text>
+<text class="word" x="188" y="197" text-anchor="middle" font-size="14" fill="#222" font-weight="bold">minust</text>
+<text class="row" x="188" y="212" text-anchor="middle" font-size="11" fill="#6b6b6b">P</text>
+<text class="row" x="188" y="227" text-anchor="middle" font-size="11" fill="#6b6b6b">{&#x27;sg&#x27;: &#x27;sg&#x27;, &#x27;el&#x27;: &#x27;el&#x27;}</text>
+<text class="word" x="281.4" y="197" text-anchor="middle" font-size="14" fill="#222" font-weight="bold">nooremad</text>
+<text class="row" x="281.4" y="212" text-anchor="middle" font-size="11" fill="#6b6b6b">C</text>
+<text class="row" x="281.4" y="227" text-anchor="middle" font-size="11" fill="#6b6b6b">{&#x27;pl&#x27;: &#x27;pl&#x27;, &#x27;n&#x27;: &#x27;n&#x27;}</text>
+<text class="word" x="380" y="197" text-anchor="middle" font-size="14" fill="#222">ajalooõpikutest</text>
+<text class="row" x="380" y="212" text-anchor="middle" font-size="11" fill="#6b6b6b">S</text>
+<text class="row" x="380" y="227" text-anchor="middle" font-size="11" fill="#6b6b6b">{&#x27;pl&#x27;: &#x27;pl&#x27;, &#x27;el&#x27;: &#x27;el&#x27;}</text>
+<text class="word" x="471.9" y="197" text-anchor="middle" font-size="14" fill="#222">ei</text>
+<text class="row" x="471.9" y="212" text-anchor="middle" font-size="11" fill="#6b6b6b">V</text>
+<text class="row" x="471.9" y="227" text-anchor="middle" font-size="11" fill="#6b6b6b">{&#x27;neg&#x27;: &#x27;neg&#x27;}</text>
+<text class="word" x="537.2" y="197" text-anchor="middle" font-size="14" fill="#222">saa</text>
+<text class="row" x="537.2" y="212" text-anchor="middle" font-size="11" fill="#6b6b6b">V</text>
+<text class="row" x="537.2" y="227" text-anchor="middle" font-size="11" fill="#6b6b6b">{&#x27;o&#x27;: &#x27;o&#x27;}</text>
+<text class="gap" x="579.2" y="197" text-anchor="middle" font-size="14" fill="#6b6b6b">…</text>
+</g>
+<text class="row-label" x="49.1" y="212" text-anchor="end" font-size="11" font-style="italic" fill="#6b6b6b">upostag</text>
+<text class="row-label" x="49.1" y="227" text-anchor="end" font-size="11" font-style="italic" fill="#6b6b6b">feats</text>
+</svg>
