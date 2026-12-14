@@ -1,12 +1,18 @@
 # Elative + comparative conflicts
 
 ## obl + xcomp
-![Syntax tree](vis_data/obl_xcomp.svg)
-
 
 **Frequency:** 2042
 
+**% of conflicts:** 75.88%
+
+**Impact per 100000 transactions:** 6.789
+
+![Syntax tree](vis_data/obl_xcomp.svg)
+
 **Verbs:** jääma, pidama, osutuma, muutuma, kujunema, minema, saama, venima, tegema, hindama, kasvama, muutma, tulema, rääkima, seadma, paistma, tõstma, tunduma, nimetama, tõusma, vähenema, väljuma, hakkama, kahanema, püsima, tundma, lugema, näima, tunnistama, viima, jätkuma, jätma, kärisema, lahkuma, mõjuma, näitama, peetuma, ajama, arvama, juhtuma, kiitma, kuulutama, lihvima, lööma, mõtlema, paisuma, planeerima, sirguma, tahtma, tõmbama, tõotama, valetama, venitama, väitma, võtma, ütlema
+
+Dominated by verbs of change of state, causation, motion, development, cognition, perception and evaluation.
 
 |Conflict examples|Other examples|
 |---|---|
@@ -16,12 +22,18 @@
 
 
 ## obl + obj
-![Syntax tree](vis_data/obl_obj.svg)
 
 **Frequency:** 335
 
+**% of conflicts:** 12.45%
+
+**Impact per 100000 transactions:** 1.114
+
+![Syntax tree](vis_data/obl_obj.svg)
+
 **Verbs:** teadma, saama, välja nägema, andma, lootma, suutma, valima, leidma, tahtma, väärima, pidama, ootama, hoolima, oskama, välja tegema, otsima, tegema, arvama, võimaldama, aitama, ihkama, kiusama, lootsima, mäletama, pakkuma, peksma, puudutama, soovima, välja valima, võitma, ahistama, armastama, austama, küsima, lubama, lööma, märkama, nägema, piinama, ründama, tooma, vajama, viima, võtma
 
+Dominated by verbs expressing cognition, perception, emotional attitudes, volition, modality and participant-directed actions.
 
 |Conflict examples|Other examples|
 |---|---|
@@ -30,11 +42,18 @@
 |Ramon Kajust pole ka väljas keegi Eesti **kõrgushüppajatest enamat** suutnud ( samapalju , 2.25 , hüppasid üle tosina aasta tagasi Tarmo Valgepea ja Ain Evard ) .|Ent olgem ausad : kui paljud **meist seda** suudavad ?|
 
 ## obl + obl
-![Syntax tree](vis_data/obl_obl.svg)
 
 **Frequency:** 168
 
+**% of conflicts:** 6.24%
+
+**Impact per 100000 transactions:** 0.559
+
+![Syntax tree](vis_data/obl_obl.svg)
+
 **Verbs:** rääkima, liikuma, tõusma, jääma, langema, mängima, saama, kaotama, unistama, valima, alustama, andma, asuma, eristama, hoidma, jätma, käima, käituma, küündima, lahkuma, mõtlema, nimetama, puuduma, pääsema, teatama, tulema, tundma, voolama, võitlema, võrduma
+
+Dominated by verbs expressing motion, directionality, change of state, communication and various types of relational meanings.
 
 |Conflict examples|Other examples|
 |---|---|
@@ -43,11 +62,18 @@
 |Arvestades artikli 17 sätteid võrdub solventsusmarginaali summa kahest järgmisest **tulemusest suuremaga** :|Määrdununa vannitoa pesukastis või riidekapis riidepuul hoidmine võrdub paljude looduslikust **kiust rõivaste** jaoks happevanni pistmisega .|
 
 ## obl + nsubj
-![Syntax tree](vis_data/obl_nsubj.svg)
 
 **Frequency:** 136
 
+**% of conflicts:** 5.05%
+
+**Impact per 100000 transactions:** 0.452
+
+![Syntax tree](vis_data/obl_nsubj.svg)
+
 **Verbs:** olema, leiduma, rääkima, tulema, juhtuma, maksma, saama, tegema, välja tulema, hakkama, jätkama, jääma, esile kerkima, leidma, pärinema, sobima, tagasi tulema, ulatuma, viibima
+
+Dominated by verbs expressing existence, presence, occurrence, emergence, spatial location and temporal development.
 
 |Conflict examples|Other examples|
 |---|---|

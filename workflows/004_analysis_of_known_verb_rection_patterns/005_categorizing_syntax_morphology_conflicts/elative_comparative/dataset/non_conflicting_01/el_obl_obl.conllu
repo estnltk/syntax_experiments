@@ -1,0 +1,2099 @@
+# sent_id = 12575827
+# text = Lumelaudade ja ratastega trikke tunnistas mägi lõunast hilisõhtuni .
+1	Lumelaudade	S	pl=pl|g=g	4	nmod	_
+2	ja	J	_	3	cc	_
+3	ratastega	S	pl=pl|kom=kom	1	conj	_
+4	trikke	S	pl=pl|p=p	5	obj	_
+5	tunnistas	V	s=s	0	root	_
+6	mägi	S	sg=sg|n=n	5	nsubj	_
+7	lõunast	S	sg=sg|el=el	5	obl:lmod	CHECK
+8	hilisõhtuni	S	sg=sg|ter=ter	5	obl:lmod	CHECK
+9	.	Z	_	5	punct	_
+
+# sent_id = 14850666
+# text = kaebdusega , kus nõutakse , et ET pakuks samast hinnast arvestatuna ka
+1	kaebdusega	S	sg=sg|kom=kom	0	root	_
+2	,	Z	_	4	punct	_
+3	kus	D	_	4	mark	_
+4	nõutakse	V	takse=takse	1	acl	_
+5	,	Z	_	8	punct	_
+6	et	J	_	8	mark	_
+7	ET	J	_	8	mark	_
+8	pakuks	V	ks=ks	4	ccomp	_
+9	samast	P	sg=sg|el=el	10	det	_
+10	hinnast	S	sg=sg|el=el	8	obl:arg	CHECK
+11	arvestatuna	A	sg=sg|es=es	8	obl	CHECK
+12	ka	D	_	8	advmod	_
+
+# sent_id = 748261
+# text = Araabia keelt kõnelnud mees kaaperdas firma Egypt Air lennuki varsti pärast seda , kui see Greenwichi aja järgi kell 15.13 ( Eesti aja järgi keel 18.13 ) Istanbulist õhku tõusis , öeldi teates .
+1	Araabia	H	sg=sg|g=g	2	nmod	_
+2	keelt	S	sg=sg|p=p	3	obj	_
+3	kõnelnud	V	nud=nud	4	acl	_
+4	mees	S	sg=sg|n=n	5	nsubj	_
+5	kaaperdas	V	s=s	0	root	_
+6	firma	S	sg=sg|n=n	5	obj	_
+7	Egypt	H	sg=sg|n=n	6	appos	_
+8	Air	H	sg=sg|n=n	7	flat	_
+9	lennuki	S	sg=sg|g=g	5	obj	_
+10	varsti	D	_	5	advmod:tmod	_
+11	pärast	K	_	12	case	_
+12	seda	P	sg=sg|p=p	5	obl:tmod	_
+13	,	Z	_	30	punct	_
+14	kui	D	_	30	mark	_
+15	see	P	sg=sg|n=n	30	nsubj	_
+16	Greenwichi	H	sg=sg|g=g	17	nmod	_
+17	aja	S	sg=sg|g=g	30	obl:tmod	_
+18	järgi	K	_	17	case	_
+19	kell	S	sg=sg|n=n	20	nmod	_
+20	15.13	N	?=?	30	obl:tmod	_
+21	(	Z	_	25	punct	_
+22	Eesti	H	sg=sg|g=g	23	nmod	_
+23	aja	S	sg=sg|g=g	30	parataxis	_
+24	järgi	K	_	23	case	_
+25	keel	S	sg=sg|n=n	30	parataxis	_
+26	18.13	N	?=?	25	nummod	_
+27	)	Z	_	25	punct	_
+28	Istanbulist	H	sg=sg|el=el	30	obl:lmod	CHECK
+29	õhku	S	sg=sg|p=p	30	obl:lmod	CHECK
+30	tõusis	V	s=s	12	acl	_
+31	,	Z	_	30	punct	_
+32	öeldi	V	ti=ti	5	conj	_
+33	teates	S	sg=sg|in=in	32	obl:lmod	_
+34	.	Z	_	5	punct	_
+
+# sent_id = 8720305
+# text = " Ega sa pole sellest kellelegi rääkinud ? "
+1	"	Z	_	7	punct	_
+2	Ega	D	_	7	advmod	_
+3	sa	P	sg=sg|n=n	7	nsubj	_
+4	pole	V	neg=neg|o=o	7	aux	_
+5	sellest	P	sg=sg|el=el	7	obl:arg	CHECK
+6	kellelegi	P	sg=sg|all=all	7	obl	CHECK
+7	rääkinud	A	_	0	root	_
+8	?	Z	_	7	punct	_
+9	"	Z	_	7	punct	_
+
+# sent_id = 7809366
+# text = rahvaparteilasest vanem kakleb koonderakondlasest punadirektoriga .
+1	rahvaparteilasest	S	sg=sg|el=el	2	nmod	_
+2	vanem	S	sg=sg|n=n	3	nsubj	_
+3	kakleb	V	b=b	0	root	_
+4	koonderakondlasest	S	sg=sg|el=el	3	obl:lmod	CHECK
+5	punadirektoriga	S	sg=sg|kom=kom	3	obl	CHECK
+6	.	Z	_	3	punct	_
+
+# sent_id = 12753203
+# text = Neissaar ei mõtle esialgu alagrupist edasipääsule .
+1	Neissaar	H	sg=sg|n=n	3	nsubj	_
+2	ei	V	neg=neg	3	aux	_
+3	mõtle	V	o=o	0	root	_
+4	esialgu	D	_	3	advmod:tmod	_
+5	alagrupist	S	sg=sg|el=el	3	obl:arg	CHECK
+6	edasipääsule	S	sg=sg|all=all	3	obl:arg	CHECK
+7	.	Z	_	3	punct	_
+
+# sent_id = 427493
+# text = Eks igaüks teab omast käest , mis juhtub õhupalliga siis , kui see ühel hetkel liiga palju õhku sisse saab .
+1	Eks	D	_	3	advmod	_
+2	igaüks	P	sg=sg|n=n	3	nsubj	_
+3	teab	V	b=b	0	root	_
+4	omast	P	sg=sg|el=el	5	amod	CHECK
+5	käest	S	sg=sg|el=el	3	obl:arg	CHECK
+6	,	Z	_	8	punct	_
+7	mis	P	sg=sg|n=n	8	nsubj	_
+8	juhtub	V	b=b	5	acl:relcl	_
+9	õhupalliga	S	sg=sg|kom=kom	8	obl	_
+10	siis	D	_	8	advmod	_
+11	,	Z	_	20	punct	_
+12	kui	J	_	20	mark	_
+13	see	P	sg=sg|n=n	20	nsubj	_
+14	ühel	P	sg=sg|ad=ad	15	det	_
+15	hetkel	S	sg=sg|ad=ad	20	obl:tmod	_
+16	liiga	D	_	17	advmod	_
+17	palju	D	_	18	advmod	_
+18	õhku	S	adt=adt	20	obj	_
+19	sisse	D	_	20	compound:prt	_
+20	saab	V	b=b	8	advcl	_
+21	.	Z	_	3	punct	_
+
+# sent_id = 8071413
+# text = Crichton rääkis kunagisest tembust kohtuprotsessil , kus kirjanik  Stephen Kessler  süüdistab teda filmi Twister ideevarguses .
+1	Crichton	H	sg=sg|n=n	2	nsubj	_
+2	rääkis	V	s=s	0	root	_
+3	kunagisest	A	sg=sg|el=el	4	amod	_
+4	tembust	S	sg=sg|el=el	2	obl:arg	CHECK
+5	kohtuprotsessil	S	sg=sg|ad=ad	2	obl:lmod	CHECK
+6	,	Z	_	11	punct	_
+7	kus	D	_	11	advmod	_
+8	kirjanik	S	sg=sg|n=n	11	nsubj	_
+9	Stephen	H	sg=sg|n=n	8	appos	_
+10	Kessler	H	sg=sg|n=n	9	flat	_
+11	süüdistab	V	b=b	5	acl	_
+12	teda	P	sg=sg|p=p	11	obj	_
+13	filmi	S	sg=sg|g=g	11	obj	_
+14	Twister	H	sg=sg|n=n	15	nmod	_
+15	ideevarguses	S	sg=sg|in=in	11	obl:lmod	_
+16	.	Z	_	2	punct	_
+
+# sent_id = 10954851
+# text = Bussifirma “ Liikor ” võttis alates 1. märtsist lisaks täiskuu- ja poolkuupiletitele kasutusele ka noorkuu- ja vanakuupiletid .
+1	Bussifirma	S	sg=sg|g=g	5	nsubj	_
+2	“	Z	_	3	punct	_
+3	Liikor	H	sg=sg|n=n	1	appos	_
+4	”	Z	_	3	punct	_
+5	võttis	V	s=s	0	root	_
+6	alates	K	_	8	case	_
+7	1.	O	?=?	8	amod	_
+8	märtsist	S	sg=sg|el=el	5	obl:tmod	CHECK
+9	lisaks	S	sg=sg|tr=tr	5	obl	CHECK
+10	täiskuu-	S	sg=sg|g=g	9	nmod	_
+11	ja	J	_	12	cc	_
+12	poolkuupiletitele	S	pl=pl|all=all	10	conj	_
+13	kasutusele	S	sg=sg|all=all	9	nmod	_
+14	ka	D	_	15	advmod	_
+15	noorkuu-	S	sg=sg|n=n	5	obj	_
+16	ja	J	_	17	cc	_
+17	vanakuupiletid	S	pl=pl|n=n	15	conj	_
+18	.	Z	_	5	punct	_
+
+# sent_id = 13433747
+# text = Oaas , mille poole ta vapralt rühkinud , asub temast kiviviske kaugusel , läbielamused vennasrahva pealinnas on teinud aga ta meeled tuhmiks .
+1	Oaas	S	sg=sg|n=n	9	nsubj	_
+2	,	Z	_	7	punct	_
+3	mille	P	sg=sg|g=g	7	obl	_
+4	poole	K	_	3	case	_
+5	ta	P	sg=sg|n=n	7	nsubj	_
+6	vapralt	D	_	7	advmod	_
+7	rühkinud	V	nud=nud	1	acl:relcl	_
+8	,	Z	_	7	punct	_
+9	asub	V	b=b	0	root	_
+10	temast	P	sg=sg|el=el	9	obl:arg	CHECK
+11	kiviviske	S	sg=sg|g=g	9	obl:lmod	CHECK
+12	kaugusel	K	_	11	case	_
+13	,	Z	_	18	punct	_
+14	läbielamused	S	pl=pl|n=n	18	nsubj	_
+15	vennasrahva	S	sg=sg|g=g	16	nmod	_
+16	pealinnas	S	sg=sg|in=in	14	nmod	_
+17	on	V	b=b	18	aux	_
+18	teinud	A	_	9	conj	_
+19	aga	J	_	18	advmod	_
+20	ta	P	sg=sg|g=g	21	nmod	_
+21	meeled	S	pl=pl|n=n	18	obj	_
+22	tuhmiks	A	sg=sg|tr=tr	18	xcomp	_
+23	.	Z	_	9	punct	_
+
+# sent_id = 4120195
+# text = Ta lisas , et USA peaks tulevikus sõdurite arvu Iraagis vähendama : " Presidendivalimiste ajaks toob Bush suure osa USA vägedest Iraagist välja " .
+1	Ta	P	sg=sg|n=n	2	nsubj	_
+2	lisas	V	s=s	0	root	_
+3	,	Z	_	11	punct	_
+4	et	J	_	11	mark	_
+5	USA	Y	?=?	11	nsubj	_
+6	peaks	V	ks=ks	11	aux	_
+7	tulevikus	S	sg=sg|in=in	11	obl:tmod	_
+8	sõdurite	S	pl=pl|g=g	9	nmod	_
+9	arvu	S	sg=sg|p=p	11	obj	_
+10	Iraagis	H	sg=sg|in=in	11	obl:lmod	_
+11	vähendama	V	ma=ma	2	ccomp	_
+12	:	Z	_	16	punct	_
+13	"	Z	_	16	punct	_
+14	Presidendivalimiste	S	pl=pl|g=g	15	nmod	_
+15	ajaks	S	sg=sg|tr=tr	16	obl:tmod	_
+16	toob	V	b=b	11	parataxis	_
+17	Bush	H	sg=sg|n=n	16	nsubj	_
+18	suure	A	sg=sg|g=g	19	amod	_
+19	osa	S	sg=sg|g=g	16	obj	_
+20	USA	Y	?=?	21	nmod	_
+21	vägedest	S	pl=pl|el=el	19	nmod	CHECK
+22	Iraagist	H	sg=sg|el=el	16	obl:lmod	CHECK
+23	välja	D	_	16	compound:prt	_
+24	"	Z	_	16	punct	_
+25	.	Z	_	2	punct	_
+
+# sent_id = 9020602
+# text = Rubriigi “ Elu riigikogus ” logol tiris sinise kulmuga mees naisterahvast patsist ja politseinik jooksis appi , kumminui õieli .
+1	Rubriigi	S	sg=sg|g=g	6	nmod	_
+2	“	Z	_	4	punct	_
+3	Elu	S	sg=sg|g=g	4	nmod	_
+4	riigikogus	S	sg=sg|in=in	1	appos	_
+5	”	Z	_	4	punct	_
+6	logol	S	sg=sg|ad=ad	7	obl:lmod	_
+7	tiris	V	s=s	0	root	_
+8	sinise	A	sg=sg|g=g	9	amod	_
+9	kulmuga	S	sg=sg|kom=kom	10	nmod	_
+10	mees	S	sg=sg|n=n	7	nsubj	_
+11	naisterahvast	S	sg=sg|el=el	7	obj	CHECK
+12	patsist	S	sg=sg|el=el	7	obl:lmod	CHECK
+13	ja	J	_	15	cc	_
+14	politseinik	S	sg=sg|n=n	15	nsubj	_
+15	jooksis	V	s=s	7	conj	_
+16	appi	S	adt=adt	15	obl:lmod	_
+17	,	Z	_	18	punct	_
+18	kumminui	S	sg=sg|n=n	15	obl:lmod	_
+19	õieli	D	_	15	compound:prt	_
+20	.	Z	_	7	punct	_
+
+# sent_id = 2531483
+# text = Rohukülast kell 6.00 hommikul väljunud parvlaev jõudis Heltermaale kell 9.30.
+1	Rohukülast	S	sg=sg|el=el	5	obl:tmod	CHECK
+2	kell	S	sg=sg|n=n	3	nmod	CHECK
+3	6.00	N	?=?	4	nummod	_
+4	hommikul	S	sg=sg|ad=ad	5	obl:tmod	_
+5	väljunud	A	_	6	acl	_
+6	parvlaev	S	sg=sg|n=n	7	nsubj	_
+7	jõudis	V	s=s	0	root	_
+8	Heltermaale	H	sg=sg|g=g	7	obl:lmod	_
+9	kell	S	sg=sg|n=n	10	nmod	_
+10	9.30	N	?=?	7	obl:tmod	_
+11	.	Z	_	7	punct	_
+
+# sent_id = 7399563
+# text = Halenaljakas on , et hoolimata hästimakstud konsultantidest tegid eestlased suure osa müügiläbirääkimistest ise ära .
+1	Halenaljakas	A	sg=sg|n=n	0	root	_
+2	on	V	vad=vad	1	cop	_
+3	,	Z	_	8	punct	_
+4	et	J	_	8	mark	_
+5	hoolimata	K	_	7	case	_
+6	hästimakstud	A	_	7	acl	_
+7	konsultantidest	S	pl=pl|el=el	8	obl:arg	_
+8	tegid	V	sid=sid	1	csubj:cop	_
+9	eestlased	S	pl=pl|n=n	8	nsubj	_
+10	suure	A	sg=sg|g=g	11	amod	_
+11	osa	S	sg=sg|g=g	8	obj	_
+12	müügiläbirääkimistest	S	pl=pl|el=el	8	obl	CHECK
+13	ise	D	_	8	advmod	CHECK
+14	ära	D	_	8	compound:prt	_
+15	.	Z	_	1	punct	_
+
+# sent_id = 10169423
+# text = Korteritehinguid uurinud töötaja lahkus 1. veebruarist keskuurimisbüroost , mistõttu Postimehel ei olnud võimalik temalt kommentaari saada .
+1	Korteritehinguid	S	pl=pl|p=p	2	obj	_
+2	uurinud	A	_	3	acl	_
+3	töötaja	S	sg=sg|n=n	4	nsubj	_
+4	lahkus	V	s=s	0	root	_
+5	1.	O	?=?	6	amod	_
+6	veebruarist	S	sg=sg|el=el	4	obl:tmod	CHECK
+7	keskuurimisbüroost	S	sg=sg|el=el	4	obl:tmod	CHECK
+8	,	Z	_	13	punct	_
+9	mistõttu	D	_	13	advmod	_
+10	Postimehel	H	sg=sg|ad=ad	13	obl	_
+11	ei	V	neg=neg	13	aux	_
+12	olnud	A	pl=pl|n=n	13	cop	_
+13	võimalik	A	sg=sg|n=n	4	advcl	_
+14	temalt	P	sg=sg|abl=abl	16	obl	_
+15	kommentaari	S	sg=sg|p=p	16	obj	_
+16	saada	V	da=da	13	csubj:cop	_
+17	.	Z	_	4	punct	_
+
+# sent_id = 1866866
+# text = Gruusia eelmise presidendi Zviad Gamsahhurdia relvastatud poolehoidjad hoiavad alates möödunud neljapäevast Lääne-Gruusias pantvangis uruguailasest , tšehhist ja rootslasest ÜRO sõjalist vaatlejat .
+1	Gruusia	H	sg=sg|g=g	3	nmod	_
+2	eelmise	A	sg=sg|g=g	3	amod	_
+3	presidendi	S	sg=sg|g=g	7	nmod	_
+4	Zviad	H	pl=pl|n=n	3	appos	_
+5	Gamsahhurdia	H	sg=sg|g=g	4	flat	_
+6	relvastatud	A	pl=pl|n=n	7	acl	_
+7	poolehoidjad	S	pl=pl|n=n	8	nsubj	_
+8	hoiavad	V	vad=vad	0	root	_
+9	alates	K	_	11	case	_
+10	möödunud	A	sg=sg|n=n	11	acl	_
+11	neljapäevast	S	sg=sg|el=el	8	obl:tmod	CHECK
+12	Lääne-Gruusias	H	sg=sg|in=in	8	obl:lmod	CHECK
+13	pantvangis	S	sg=sg|in=in	14	nmod	_
+14	uruguailasest	S	sg=sg|el=el	8	obl:arg	_
+15	,	Z	_	16	punct	_
+16	tšehhist	S	sg=sg|el=el	14	conj	_
+17	ja	J	_	18	cc	_
+18	rootslasest	S	sg=sg|el=el	14	conj	_
+19	ÜRO	Y	?=?	21	nmod	_
+20	sõjalist	A	sg=sg|p=p	21	amod	_
+21	vaatlejat	S	sg=sg|p=p	8	obj	_
+22	.	Z	_	8	punct	_
+
+# sent_id = 1452899
+# text = Abiruumis tungis üks kurjategijatest talle kallale ja üritas politseinikule kirvega pähe lüüa .
+1	Abiruumis	S	sg=sg|in=in	2	obl:lmod	_
+2	tungis	V	s=s	0	root	_
+3	üks	P	sg=sg|n=n	2	nsubj	_
+4	kurjategijatest	S	pl=pl|el=el	2	obl	CHECK
+5	talle	P	sg=sg|all=all	2	obl	CHECK
+6	kallale	D	_	2	compound:prt	_
+7	ja	J	_	8	cc	_
+8	üritas	V	s=s	2	conj	_
+9	politseinikule	S	sg=sg|all=all	12	obl	_
+10	kirvega	S	sg=sg|kom=kom	12	obl	_
+11	pähe	S	adt=adt	12	obj	_
+12	lüüa	V	da=da	8	xcomp	_
+13	.	Z	_	2	punct	_
+
+# sent_id = 5482806
+# text = Keila linnavalitsuse pressiesindaja Valdur Vacht ütles BNS-le , et tegemist on väikeosalusega veefirmas , millest linnale otseselt mingit kasu ei tõuse ning seetõttu on kavas see maha müüa .
+1	Keila	H	sg=sg|g=g	2	nmod	_
+2	linnavalitsuse	S	sg=sg|g=g	3	nmod	_
+3	pressiesindaja	S	sg=sg|n=n	6	nsubj	_
+4	Valdur	H	sg=sg|n=n	3	appos	_
+5	Vacht	H	sg=sg|n=n	4	flat	_
+6	ütles	V	s=s	0	root	_
+7	BNS-le	Y	sg=sg|all=all	6	obl	_
+8	,	Z	_	12	punct	_
+9	et	J	_	12	mark	_
+10	tegemist	S	sg=sg|p=p	12	nsubj:cop	_
+11	on	V	vad=vad	12	cop	_
+12	väikeosalusega	S	sg=sg|kom=kom	13	nmod	_
+13	veefirmas	S	sg=sg|in=in	6	ccomp	_
+14	,	Z	_	21	punct	_
+15	millest	P	pl=pl|el=el	21	obl:arg	CHECK
+16	linnale	S	sg=sg|all=all	21	obl	CHECK
+17	otseselt	D	_	21	advmod	_
+18	mingit	P	sg=sg|p=p	19	det	_
+19	kasu	S	sg=sg|p=p	21	nsubj	_
+20	ei	V	neg=neg	21	aux	_
+21	tõuse	V	o=o	13	acl:relcl	_
+22	ning	J	_	25	cc	_
+23	seetõttu	D	_	25	advmod	_
+24	on	V	b=b	25	cop	_
+25	kavas	S	sg=sg|in=in	13	conj	_
+26	see	P	sg=sg|n=n	28	obj	_
+27	maha	D	_	28	compound:prt	_
+28	müüa	V	da=da	25	csubj:cop	_
+29	.	Z	_	6	punct	_
+
+# sent_id = 9003081
+# text = Vaevalt , et üürnikud naisterahvast majaomanikule kätega kallale lähevad .
+1	Vaevalt	D	_	0	root	_
+2	,	Z	_	9	punct	_
+3	et	J	_	9	mark	_
+4	üürnikud	S	pl=pl|n=n	9	nsubj	_
+5	naisterahvast	S	sg=sg|el=el	9	obj	CHECK
+6	majaomanikule	S	sg=sg|all=all	9	obl	CHECK
+7	kätega	S	pl=pl|kom=kom	9	obl	_
+8	kallale	D	_	9	compound:prt	_
+9	lähevad	V	vad=vad	1	advcl	_
+10	.	Z	_	1	punct	_
+
+# sent_id = 4368803
+# text = Suusaalade esindajatest esimestena alustavad uut MK-hooaega murdmaasuusatajad , kelle esimene võistluspaik on juba viiendat aasta järjest Düsseldorf .
+1	Suusaalade	H	pl=pl|g=g	2	nmod	_
+2	esindajatest	S	pl=pl|el=el	4	obl	CHECK
+3	esimestena	O	pl=pl|es=es	2	nmod	CHECK
+4	alustavad	V	vad=vad	0	root	_
+5	uut	A	sg=sg|p=p	6	amod	_
+6	MK-hooaega	S	sg=sg|p=p	7	nmod	_
+7	murdmaasuusatajad	S	pl=pl|n=n	4	nsubj	_
+8	,	Z	_	11	punct	_
+9	kelle	P	pl=pl|g=g	11	nmod	_
+10	esimene	O	sg=sg|n=n	11	amod	_
+11	võistluspaik	S	sg=sg|n=n	17	nsubj:cop	_
+12	on	V	vad=vad	17	cop	_
+13	juba	D	_	17	advmod	_
+14	viiendat	O	sg=sg|p=p	15	amod	_
+15	aasta	S	sg=sg|g=g	17	obl:tmod	_
+16	järjest	D	_	17	advmod	_
+17	Düsseldorf	H	sg=sg|n=n	7	acl:relcl	_
+18	.	Z	_	4	punct	_
+
+# sent_id = 6602091
+# text = Kui mängime märtsist novembrini , siis võib-olla polegi meil teist valikut , kui iga aasta muru uuendada . "
+1	Kui	J	_	2	mark	_
+2	mängime	V	me=me	9	advcl	_
+3	märtsist	S	sg=sg|el=el	2	obl:lmod	CHECK
+4	novembrini	S	sg=sg|ter=ter	2	obl:tmod	CHECK
+5	,	Z	_	2	punct	_
+6	siis	J	_	9	advmod	_
+7	võib-olla	D	_	9	advmod	_
+8	polegi	V	neg=neg|o=o	9	cop	_
+9	meil	P	pl=pl|ad=ad	0	root	_
+10	teist	O	sg=sg|p=p	11	det	_
+11	valikut	S	sg=sg|p=p	9	nsubj:cop	_
+12	,	Z	_	17	punct	_
+13	kui	J	_	17	mark	_
+14	iga	P	sg=sg|g=g	15	det	_
+15	aasta	S	sg=sg|g=g	16	nmod	_
+16	muru	S	sg=sg|p=p	17	obj	_
+17	uuendada	V	da=da	9	advcl	_
+18	.	Z	_	9	punct	_
+19	"	Z	_	9	punct	_
+
+# sent_id = 7504365
+# text = Isa sisemine aeg oli saanud väliseks , kuid seal , kuuekümne aasta vanusel kortsus nahal , sisselangenud ninal ja väljalangenud juustel mõjus rõõm aja kingitud aastatest kohatu ja koomilisena .
+1	Isa	S	sg=sg|n=n	3	nmod	_
+2	sisemine	A	sg=sg|n=n	3	amod	_
+3	aeg	S	sg=sg|n=n	5	nsubj	_
+4	oli	V	s=s	5	aux	_
+5	saanud	A	pl=pl|n=n	0	root	_
+6	väliseks	A	sg=sg|tr=tr	5	xcomp	_
+7	,	Z	_	22	punct	_
+8	kuid	J	_	22	cc	_
+9	seal	D	_	22	advmod:lmod	_
+10	,	Z	_	15	punct	_
+11	kuuekümne	N	sg=sg|g=g	12	nummod	_
+12	aasta	S	sg=sg|g=g	13	nmod	_
+13	vanusel	S	sg=sg|ad=ad	14	obl	_
+14	kortsus	A	_	15	amod	_
+15	nahal	S	sg=sg|ad=ad	9	conj	_
+16	,	Z	_	18	punct	_
+17	sisselangenud	A	pl=pl|n=n	18	acl	_
+18	ninal	S	sg=sg|ad=ad	22	obl:lmod	_
+19	ja	J	_	21	cc	_
+20	väljalangenud	A	_	21	acl	_
+21	juustel	S	pl=pl|ad=ad	18	conj	_
+22	mõjus	V	s=s	5	conj	_
+23	rõõm	S	sg=sg|n=n	22	nsubj	_
+24	aja	S	sg=sg|g=g	26	nmod	_
+25	kingitud	A	_	26	acl	_
+26	aastatest	S	pl=pl|el=el	22	obl:tmod	CHECK
+27	kohatu	A	sg=sg|g=g	22	xcomp	CHECK
+28	ja	J	_	29	cc	_
+29	koomilisena	A	sg=sg|es=es	27	conj	_
+30	.	Z	_	5	punct	_
+
+# sent_id = 768920
+# text = Itaallased tabasid 21-st kolmesest 12 ja 25-st vabaviskest 24.
+1	Itaallased	S	pl=pl|n=n	2	nsubj	_
+2	tabasid	V	sid=sid	0	root	_
+3	21-st	N	sg=sg|el=el	2	obl	CHECK
+4	kolmesest	A	sg=sg|el=el	5	amod	CHECK
+5	12	N	?=?	8	nummod	_
+6	ja	J	_	7	cc	_
+7	25-st	N	sg=sg|el=el	5	conj	_
+8	vabaviskest	S	sg=sg|el=el	9	obl	_
+9	24.	O	?=?	2	conj	_
+
+# sent_id = 7939006
+# text = " Mõnikord see lihtsalt kujuneb nii välja , " räägin rahulikult , nagu käiks jutt millestki igapäevasest , ?
+1	"	Z	_	5	punct	_
+2	Mõnikord	D	_	5	advmod:tmod	_
+3	see	P	sg=sg|n=n	5	nsubj	_
+4	lihtsalt	D	_	5	advmod	_
+5	kujuneb	V	b=b	10	ccomp	_
+6	nii	D	_	5	advmod	_
+7	välja	D	_	5	compound:prt	_
+8	,	Z	_	5	punct	_
+9	"	Z	_	5	punct	_
+10	räägin	V	n=n	0	root	_
+11	rahulikult	D	_	10	advmod	_
+12	,	Z	_	14	punct	_
+13	nagu	D	_	14	mark	_
+14	käiks	V	ks=ks	10	advcl	_
+15	jutt	S	sg=sg|n=n	14	nsubj	_
+16	millestki	P	sg=sg|el=el	17	det	CHECK
+17	igapäevasest	A	sg=sg|el=el	14	obl:arg	CHECK
+18	,	Z	_	10	punct	_
+19	?	Z	_	10	punct	_
+
+# sent_id = 5165748
+# text = Sakala saalis langeb suurem osa valgusest modellidele lagipähe .
+1	Sakala	H	sg=sg|g=g	2	nmod	_
+2	saalis	S	sg=sg|in=in	3	obl:lmod	_
+3	langeb	V	b=b	0	root	_
+4	suurem	C	sg=sg|n=n	5	amod	_
+5	osa	S	sg=sg|n=n	3	nsubj	_
+6	valgusest	S	sg=sg|el=el	5	nmod	CHECK
+7	modellidele	S	pl=pl|all=all	3	obl	CHECK
+8	lagipähe	S	adt=adt	3	nsubj	_
+9	.	Z	_	3	punct	_
+
+# sent_id = 4793521
+# text = Sooduspakkumine kehtib alates 21. juulist kell 00.00 kuni 22. juulini kell 23.59 ning sel ajavahemikul on helistamine Leetu tavahinnast poole odavam .
+1	Sooduspakkumine	S	sg=sg|n=n	2	nsubj	_
+2	kehtib	V	b=b	0	root	_
+3	alates	K	_	5	case	_
+4	21.	O	?=?	5	amod	_
+5	juulist	S	sg=sg|el=el	2	obl:tmod	CHECK
+6	kell	S	sg=sg|n=n	7	nmod	CHECK
+7	00.00	N	?=?	10	nummod	_
+8	kuni	K	_	10	case	_
+9	22.	O	?=?	7	conj	_
+10	juulini	S	sg=sg|ter=ter	2	obl:tmod	_
+11	kell	S	sg=sg|n=n	10	nmod	_
+12	23.59	N	?=?	10	nummod	_
+13	ning	J	_	21	cc	_
+14	sel	P	sg=sg|ad=ad	15	det	_
+15	ajavahemikul	S	sg=sg|ad=ad	21	obl:tmod	_
+16	on	V	vad=vad	21	cop	_
+17	helistamine	S	sg=sg|n=n	21	nsubj:cop	_
+18	Leetu	H	adt=adt	19	nmod	_
+19	tavahinnast	S	sg=sg|el=el	17	nmod	_
+20	poole	N	sg=sg|g=g	21	obl	_
+21	odavam	C	sg=sg|n=n	2	conj	_
+22	.	Z	_	2	punct	_
+
+# sent_id = 4647555
+# text = Rahvusvaheliste petturite kätte sattunud miljonid liikusid Eestist Šveitsi just Bankers Trusti kaudu .
+1	Rahvusvaheliste	A	pl=pl|g=g	2	amod	_
+2	petturite	S	pl=pl|g=g	4	obl	_
+3	kätte	K	_	2	case	_
+4	sattunud	A	sg=sg|n=n	5	acl	_
+5	miljonid	N	pl=pl|n=n	6	nsubj	_
+6	liikusid	V	sid=sid	0	root	_
+7	Eestist	H	sg=sg|el=el	6	obl:lmod	CHECK
+8	Šveitsi	H	sg=sg|g=g	6	obl:lmod	CHECK
+9	just	I	_	10	advmod	_
+10	Bankers	H	sg=sg|n=n	6	obl	_
+11	Trusti	H	sg=sg|g=g	10	flat	_
+12	kaudu	K	_	10	case	_
+13	.	Z	_	6	punct	_
+
+# sent_id = 14285250
+# text = Tõsi , see ilu langes vastu südaööd iseseisvalt suure ragina saatel lõkke tipust murule .
+1	Tõsi	S	sg=sg|n=n	0	root	_
+2	,	Z	_	5	punct	_
+3	see	P	sg=sg|n=n	4	det	_
+4	ilu	S	sg=sg|n=n	5	nsubj	_
+5	langes	V	s=s	1	conj	_
+6	vastu	K	_	7	case	_
+7	südaööd	S	sg=sg|p=p	5	obl:lmod	_
+8	iseseisvalt	D	_	5	advmod	_
+9	suure	A	sg=sg|g=g	10	amod	_
+10	ragina	S	sg=sg|g=g	5	obl	_
+11	saatel	K	_	10	case	_
+12	lõkke	S	sg=sg|g=g	13	nmod	_
+13	tipust	S	sg=sg|el=el	5	obl:lmod	CHECK
+14	murule	S	sg=sg|all=all	5	obl:lmod	CHECK
+15	.	Z	_	1	punct	_
+
+# sent_id = 2635408
+# text = Imiku kõrvalt keskkoolis õppiva Kadri ema Liidia käitus oma puberteedist tütrega risti vastupidi eelmisele loole .
+1	Imiku	S	sg=sg|g=g	4	obl	_
+2	kõrvalt	K	_	1	case	_
+3	keskkoolis	S	sg=sg|in=in	4	obl:lmod	_
+4	õppiva	A	sg=sg|g=g	5	acl	_
+5	Kadri	H	sg=sg|n=n	8	nsubj	_
+6	ema	S	sg=sg|n=n	5	flat	_
+7	Liidia	H	sg=sg|n=n	5	flat	_
+8	käitus	V	s=s	0	root	_
+9	oma	P	sg=sg|g=g	10	nmod	_
+10	puberteedist	S	sg=sg|el=el	8	obl:lmod	CHECK
+11	tütrega	S	sg=sg|kom=kom	8	obl	CHECK
+12	risti	D	_	13	advmod	_
+13	vastupidi	D	_	8	advmod	_
+14	eelmisele	A	sg=sg|all=all	15	amod	_
+15	loole	S	sg=sg|all=all	8	obl:lmod	_
+16	.	Z	_	8	punct	_
+
+# sent_id = 2784335
+# text = Kuid samas ei suutnud Ansip varjata pahameelt , et komisjoni pakutud napist kvoodist aastateks 2008-2012 ei jätku enam selle müügiks , mille eest Eesti Energia teenis viimase kahe aastaga kokku 2,7 miljardit krooni .
+1	Kuid	J	_	4	cc	_
+2	samas	D	_	4	advmod	_
+3	ei	V	neg=neg	4	aux	_
+4	suutnud	V	nud=nud	0	root	_
+5	Ansip	H	sg=sg|n=n	4	nsubj	_
+6	varjata	V	da=da	4	xcomp	_
+7	pahameelt	S	sg=sg|p=p	6	obj	_
+8	,	Z	_	19	punct	_
+9	et	J	_	19	mark	_
+10	komisjoni	S	sg=sg|g=g	11	obl:agent	_
+11	pakutud	A	pl=pl|n=n	13	acl	_
+12	napist	A	sg=sg|el=el	13	amod	_
+13	kvoodist	S	sg=sg|el=el	19	obl:lmod	CHECK
+14	aastateks	S	pl=pl|tr=tr	13	nmod	CHECK
+15	2008	N	?=?	14	nummod	_
+16	-	Z	_	17	punct	_
+17	2012	N	?=?	14	nummod	_
+18	ei	V	neg=neg	19	aux	_
+19	jätku	V	o=o	7	acl	_
+20	enam	D	_	19	advmod	_
+21	selle	P	sg=sg|g=g	22	nmod	_
+22	müügiks	S	sg=sg|tr=tr	19	xcomp	_
+23	,	Z	_	28	punct	_
+24	mille	P	pl=pl|g=g	28	obl	_
+25	eest	K	_	24	case	_
+26	Eesti	H	sg=sg|g=g	27	nmod	_
+27	Energia	S	sg=sg|n=n	28	nsubj	_
+28	teenis	V	s=s	22	acl:relcl	_
+29	viimase	A	sg=sg|g=g	30	amod	_
+30	kahe	N	sg=sg|g=g	31	nummod	_
+31	aastaga	S	sg=sg|kom=kom	28	obl	_
+32	kokku	D	_	28	compound:prt	_
+33	2,7	N	?=?	34	compound	_
+34	miljardit	N	sg=sg|p=p	35	nummod	_
+35	krooni	S	sg=sg|p=p	28	obj	_
+36	.	Z	_	4	punct	_
+
+# sent_id = 6962375
+# text = Kuid teatakse sedagi , et naise vägi on keerulistes oludes meie rahvast raskustest läbi kandnud ning naised on ajast aega oma muret hiiekohtade ja pühade puudega jaganud .
+1	Kuid	J	_	2	cc	_
+2	teatakse	V	takse=takse	0	root	_
+3	sedagi	P	sg=sg|p=p	2	obj	_
+4	,	Z	_	15	punct	_
+5	et	J	_	15	mark	_
+6	naise	S	sg=sg|g=g	7	nmod	_
+7	vägi	S	sg=sg|n=n	15	nsubj	_
+8	on	V	vad=vad	15	aux	_
+9	keerulistes	A	pl=pl|in=in	10	amod	_
+10	oludes	S	pl=pl|in=in	15	obl:lmod	_
+11	meie	P	pl=pl|g=g	12	nmod	_
+12	rahvast	S	sg=sg|p=p	15	obj	_
+13	raskustest	S	pl=pl|el=el	15	obl:lmod	_
+14	läbi	D	_	15	compound:prt	_
+15	kandnud	A	pl=pl|n=n	3	acl	_
+16	ning	J	_	27	cc	_
+17	naised	S	pl=pl|n=n	27	nsubj	_
+18	on	V	b=b	27	aux	_
+19	ajast	S	sg=sg|el=el	20	nmod	CHECK
+20	aega	S	sg=sg|p=p	27	obl	CHECK
+21	oma	P	sg=sg|g=g	22	nmod	_
+22	muret	S	sg=sg|p=p	27	obj	_
+23	hiiekohtade	S	pl=pl|g=g	27	obl	_
+24	ja	J	_	25	cc	_
+25	pühade	S	pl=pl|g=g	23	conj	_
+26	puudega	S	pl=pl|kom=kom	23	conj	_
+27	jaganud	A	_	15	conj	_
+28	.	Z	_	2	punct	_
+
+# sent_id = 8306668
+# text = Juunis 1940 lavastas külaline Moskvast  Andrei Ždanov  Tallinnas proletaarse näitemängu “ Rahva tahe ” .
+1	Juunis	S	sg=sg|in=in	3	obl:tmod	_
+2	1940	N	?=?	1	nummod	_
+3	lavastas	V	s=s	0	root	_
+4	külaline	S	sg=sg|n=n	3	nsubj	_
+5	Moskvast	H	sg=sg|el=el	3	obl:lmod	CHECK
+6	Andrei	H	sg=sg|n=n	3	obl	CHECK
+7	Ždanov	H	sg=sg|n=n	6	flat	_
+8	Tallinnas	H	sg=sg|in=in	3	obl:lmod	_
+9	proletaarse	A	sg=sg|g=g	10	amod	_
+10	näitemängu	S	sg=sg|p=p	3	obj	_
+11	“	Z	_	13	punct	_
+12	Rahva	H	sg=sg|g=g	13	nmod	_
+13	tahe	S	sg=sg|n=n	10	appos	_
+14	”	Z	_	13	punct	_
+15	.	Z	_	3	punct	_
+
+# sent_id = 6334293
+# text = Seal suitsetas noor Peeter koos oma saksa sõpradega pikka piipu , jõi õlut ja unistas Venemaa viimisest Euroopasse .
+1	Seal	D	_	2	advmod:lmod	_
+2	suitsetas	V	s=s	0	root	_
+3	noor	A	sg=sg|n=n	4	amod	_
+4	Peeter	H	sg=sg|n=n	2	nsubj	_
+5	koos	K	_	8	case	_
+6	oma	P	sg=sg|g=g	8	nmod	_
+7	saksa	G	_	8	amod	_
+8	sõpradega	S	pl=pl|kom=kom	2	obl	_
+9	pikka	A	sg=sg|p=p	10	amod	_
+10	piipu	S	sg=sg|p=p	2	obj	_
+11	,	Z	_	12	punct	_
+12	jõi	V	s=s	2	conj	_
+13	õlut	S	sg=sg|p=p	12	obj	_
+14	ja	J	_	15	cc	_
+15	unistas	V	s=s	2	conj	_
+16	Venemaa	H	sg=sg|g=g	17	nmod	_
+17	viimisest	S	sg=sg|el=el	15	obl:arg	CHECK
+18	Euroopasse	H	sg=sg|ill=ill	15	obl:lmod	CHECK
+19	.	Z	_	2	punct	_
+
+# sent_id = 10971528
+# text = Kuus firmat esitas tõsise pakkumise , millest kolmega alustas Levicom konkreetseid läbirääkimisi .
+1	Kuus	N	sg=sg|n=n	2	nummod	_
+2	firmat	S	sg=sg|p=p	3	nsubj	_
+3	esitas	V	s=s	0	root	_
+4	tõsise	A	sg=sg|g=g	5	amod	_
+5	pakkumise	S	sg=sg|g=g	3	obj	_
+6	,	Z	_	9	punct	_
+7	millest	P	sg=sg|el=el	9	obl:arg	CHECK
+8	kolmega	N	sg=sg|kom=kom	9	obl	CHECK
+9	alustas	V	s=s	5	acl:relcl	_
+10	Levicom	H	sg=sg|n=n	9	nsubj	_
+11	konkreetseid	A	pl=pl|p=p	12	amod	_
+12	läbirääkimisi	S	pl=pl|p=p	9	obj	_
+13	.	Z	_	3	punct	_
+
+# sent_id = 14581902
+# text = Nii nagu võitleme varastest narkaritega ( terroristidega )- narkomaania ( terrorismi ) põhjuseid - narkomaaniale tõukavat ühiskonda , ei proovi keegi muuta .
+1	Nii	D	_	3	mark	_
+2	nagu	D	_	1	fixed	_
+3	võitleme	V	me=me	21	advcl	_
+4	varastest	S	pl=pl|el=el	3	obl:arg	CHECK
+5	narkaritega	S	pl=pl|kom=kom	3	obl	CHECK
+6	(	Z	_	7	punct	_
+7	terroristidega	S	pl=pl|kom=kom	5	parataxis	_
+8	)	Z	_	7	punct	_
+9	-	Z	_	10	punct	_
+10	narkomaania	S	sg=sg|n=n	14	nmod	_
+11	(	Z	_	12	punct	_
+12	terrorismi	S	sg=sg|g=g	10	parataxis	_
+13	)	Z	_	12	punct	_
+14	põhjuseid	S	pl=pl|p=p	3	obj	_
+15	-	Z	_	18	punct	_
+16	narkomaaniale	S	sg=sg|all=all	17	obl:arg	_
+17	tõukavat	V	vat=vat	18	acl	_
+18	ühiskonda	S	sg=sg|p=p	14	appos	_
+19	,	Z	_	21	punct	_
+20	ei	V	neg=neg	21	aux	_
+21	proovi	V	o=o	0	root	_
+22	keegi	P	sg=sg|n=n	21	nsubj	_
+23	muuta	V	da=da	21	xcomp	_
+24	.	Z	_	21	punct	_
+
+# sent_id = 11590966
+# text = Groznõi piiramisest eluga välja tulnud Jelena Gontšaruk jutustas ajalehe Die Welt ajakirjanikule oma keldris veedetud kuudest .
+1	Groznõi	H	sg=sg|n=n	2	nmod	_
+2	piiramisest	S	sg=sg|el=el	5	obl:arg	CHECK
+3	eluga	S	sg=sg|kom=kom	5	obl	CHECK
+4	välja	D	_	5	compound:prt	_
+5	tulnud	V	nud=nud	6	acl	_
+6	Jelena	H	sg=sg|n=n	8	nsubj	_
+7	Gontšaruk	H	sg=sg|n=n	6	flat	_
+8	jutustas	V	s=s	0	root	_
+9	ajalehe	S	sg=sg|g=g	8	obj	_
+10	Die	H	sg=sg|n=n	9	appos	_
+11	Welt	H	sg=sg|n=n	10	flat	_
+12	ajakirjanikule	S	sg=sg|all=all	8	obl	_
+13	oma	P	sg=sg|g=g	14	nmod	_
+14	keldris	S	sg=sg|in=in	15	obl:lmod	_
+15	veedetud	A	_	16	acl	_
+16	kuudest	S	pl=pl|el=el	8	obl:arg	_
+17	.	Z	_	8	punct	_
+
+# sent_id = 9863479
+# text = Ajakirjanikele on aga enamikul mustanahalistest tulevikuplaanide kohta olemas üks ja sama vastus - olen siin ennast näitamas , unistan pääsust NBAsse .
+1	Ajakirjanikele	S	pl=pl|all=all	2	obl	_
+2	on	V	vad=vad	0	root	_
+3	aga	J	_	2	advmod	_
+4	enamikul	S	sg=sg|ad=ad	2	obl	_
+5	mustanahalistest	A	pl=pl|el=el	6	amod	_
+6	tulevikuplaanide	S	pl=pl|g=g	2	obl	_
+7	kohta	K	_	6	case	_
+8	olemas	V	mas=mas	2	xcomp	_
+9	üks	N	sg=sg|n=n	12	det	_
+10	ja	J	_	11	cc	_
+11	sama	P	sg=sg|n=n	9	conj	_
+12	vastus	S	sg=sg|n=n	2	nsubj	_
+13	-	Z	_	14	punct	_
+14	olen	V	n=n	2	parataxis	_
+15	siin	D	_	14	advmod:lmod	_
+16	ennast	P	sg=sg|p=p	17	obj	_
+17	näitamas	V	mas=mas	14	xcomp	_
+18	,	Z	_	19	punct	_
+19	unistan	V	n=n	2	conj	_
+20	pääsust	S	sg=sg|el=el	19	obj	CHECK
+21	NBAsse	Y	sg=sg|ill=ill	19	obl:lmod	CHECK
+22	.	Z	_	2	punct	_
+
+# sent_id = 15740791
+# text = Iga lepinguosaline riik võib igal ajal enda tehtud reservatsiooni tagasi võtta ; reservatsioon kaotab kehtivuse tagasivõtmisest teatamisele järgneva kolmanda kalendrikuu esimesel päeval .
+1	Iga	P	sg=sg|n=n	3	det	_
+2	lepinguosaline	A	sg=sg|n=n	3	amod	_
+3	riik	S	sg=sg|n=n	11	nsubj	_
+4	võib	V	b=b	11	aux	_
+5	igal	P	sg=sg|ad=ad	6	det	_
+6	ajal	S	sg=sg|ad=ad	11	obl:tmod	_
+7	enda	P	sg=sg|g=g	8	obl:agent	_
+8	tehtud	A	sg=sg|n=n	9	acl	_
+9	reservatsiooni	S	sg=sg|g=g	11	obj	_
+10	tagasi	D	_	11	compound:prt	_
+11	võtta	V	da=da	0	root	_
+12	;	Z	_	14	punct	_
+13	reservatsioon	S	sg=sg|n=n	14	nsubj	_
+14	kaotab	V	b=b	11	parataxis	_
+15	kehtivuse	S	sg=sg|g=g	16	nmod	_
+16	tagasivõtmisest	S	sg=sg|el=el	14	obl:arg	CHECK
+17	teatamisele	S	sg=sg|all=all	18	obl:arg	CHECK
+18	järgneva	A	sg=sg|g=g	20	acl	_
+19	kolmanda	O	sg=sg|g=g	20	amod	_
+20	kalendrikuu	S	sg=sg|g=g	22	nmod	_
+21	esimesel	O	sg=sg|ad=ad	22	amod	_
+22	päeval	S	sg=sg|ad=ad	14	obl:tmod	_
+23	.	Z	_	11	punct	_
+
+# sent_id = 5923459
+# text = Olime PPK-35-ga tõusnud esiliigast meistriliigasse ja suutsime kohe võidelda meistritiitli pärast .
+1	Olime	V	sime=sime	3	aux	_
+2	PPK-35-ga	Y	sg=sg|kom=kom	3	obl	_
+3	tõusnud	A	_	0	root	_
+4	esiliigast	S	sg=sg|el=el	3	obl:lmod	CHECK
+5	meistriliigasse	S	sg=sg|ill=ill	3	obl:lmod	CHECK
+6	ja	J	_	7	cc	_
+7	suutsime	V	sime=sime	3	conj	_
+8	kohe	D	_	7	advmod	_
+9	võidelda	V	da=da	7	xcomp	_
+10	meistritiitli	S	sg=sg|g=g	9	obl	_
+11	pärast	K	_	10	case	_
+12	.	Z	_	3	punct	_
+
+# sent_id = 1416659
+# text = Birminghamis toimunud MMil maandus Pertelson vastase võttest kaelale .
+1	Birminghamis	H	sg=sg|in=in	2	obl:lmod	_
+2	toimunud	V	nud=nud	3	acl	_
+3	MMil	Y	sg=sg|ad=ad	4	obl:lmod	_
+4	maandus	V	s=s	0	root	_
+5	Pertelson	H	sg=sg|n=n	4	nsubj	_
+6	vastase	S	sg=sg|g=g	7	nmod	_
+7	võttest	S	sg=sg|el=el	4	obl:arg	CHECK
+8	kaelale	S	sg=sg|all=all	4	obl:lmod	CHECK
+9	.	Z	_	4	punct	_
+
+# sent_id = 6463047
+# text = Näiteks võeti Rootsis selline töö ette juba aastate eest ning praegu mängib sealsest elanikkonnast golfi umbes kaheksa protsenti .
+1	Näiteks	S	sg=sg|tr=tr	2	advmod	_
+2	võeti	V	ti=ti	0	root	_
+3	Rootsis	H	sg=sg|in=in	2	obl:lmod	_
+4	selline	P	sg=sg|n=n	5	det	_
+5	töö	S	sg=sg|n=n	2	obj	_
+6	ette	D	_	2	compound:prt	_
+7	juba	D	_	8	advmod	_
+8	aastate	S	pl=pl|g=g	2	obl:tmod	_
+9	eest	K	_	8	case	_
+10	ning	J	_	12	cc	_
+11	praegu	D	_	12	advmod:tmod	_
+12	mängib	V	b=b	2	conj	_
+13	sealsest	A	sg=sg|el=el	14	amod	_
+14	elanikkonnast	S	sg=sg|el=el	12	obl	CHECK
+15	golfi	S	adt=adt	12	nsubj	CHECK
+16	umbes	D	_	17	advmod	_
+17	kaheksa	N	sg=sg|n=n	18	nummod	_
+18	protsenti	S	sg=sg|p=p	12	obj	_
+19	.	Z	_	2	punct	_
+
+# sent_id = 10626290
+# text = Reformi- ja Keskerakond , kes seni on võidelnud kõigest hingest valimisliitude vastu , ei suutnud otsustaval hetkel saada kokku rohkem kui kaheksa häält , ehkki neid endid on Riigikogus tervelt 29.
+1	Reformi-	H	sg=sg|g=g	15	nsubj	_
+2	ja	J	_	3	cc	_
+3	Keskerakond	H	sg=sg|n=n	1	conj	_
+4	,	Z	_	8	punct	_
+5	kes	P	sg=sg|n=n	8	nsubj	_
+6	seni	D	_	8	advmod:tmod	_
+7	on	V	b=b	8	aux	_
+8	võidelnud	A	_	1	acl:relcl	_
+9	kõigest	P	sg=sg|el=el	10	det	_
+10	hingest	S	sg=sg|el=el	8	obl:arg	CHECK
+11	valimisliitude	S	pl=pl|g=g	10	nmod	CHECK
+12	vastu	K	_	11	case	_
+13	,	Z	_	8	punct	_
+14	ei	V	neg=neg	15	aux	_
+15	suutnud	A	_	0	root	_
+16	otsustaval	A	sg=sg|ad=ad	17	acl	_
+17	hetkel	S	sg=sg|ad=ad	15	obl:tmod	_
+18	saada	V	da=da	15	xcomp	_
+19	kokku	D	_	18	compound:prt	_
+20	rohkem	D	_	22	advmod	_
+21	kui	D	_	20	fixed	_
+22	kaheksa	N	sg=sg|n=n	23	nummod	_
+23	häält	S	sg=sg|p=p	18	obj	_
+24	,	Z	_	31	punct	_
+25	ehkki	J	_	31	mark	_
+26	neid	P	pl=pl|p=p	27	det	_
+27	endid	P	pl=pl|p=p	29	nsubj:cop	_
+28	on	V	vad=vad	31	cop	_
+29	Riigikogus	H	sg=sg|in=in	31	obl:lmod	_
+30	tervelt	D	_	31	advmod	_
+31	29.	O	?=?	15	advcl	_
+
+# sent_id = 11091977
+# text = Ma ei tea , mida Lembit tundis , kui ta seda luges , aga ma kujutlen , kuidas need sõnad tema kõrvadest ajusse pugesid , alateadvuses kinnistusid , mööda selgroogu alla kihutasid , varvastes kummitasid ja nina sügelema ajasid .
+1	Ma	P	sg=sg|n=n	3	nsubj	_
+2	ei	V	neg=neg	3	aux	_
+3	tea	V	o=o	0	root	_
+4	,	Z	_	7	punct	_
+5	mida	P	sg=sg|p=p	7	obj	_
+6	Lembit	H	sg=sg|n=n	7	nsubj	_
+7	tundis	V	s=s	3	ccomp	_
+8	,	Z	_	12	punct	_
+9	kui	D	_	12	mark	_
+10	ta	P	sg=sg|n=n	12	nsubj	_
+11	seda	P	sg=sg|p=p	12	obj	_
+12	luges	V	s=s	7	advcl	_
+13	,	Z	_	16	punct	_
+14	aga	J	_	16	cc	_
+15	ma	P	sg=sg|n=n	16	nsubj	_
+16	kujutlen	V	n=n	3	conj	_
+17	,	Z	_	24	punct	_
+18	kuidas	D	_	24	mark	_
+19	need	P	pl=pl|n=n	20	det	_
+20	sõnad	S	pl=pl|n=n	24	nsubj	_
+21	tema	P	sg=sg|g=g	22	nmod	_
+22	kõrvadest	S	pl=pl|el=el	24	obl:lmod	CHECK
+23	ajusse	S	sg=sg|ill=ill	24	obl:lmod	CHECK
+24	pugesid	V	sid=sid	16	ccomp	_
+25	,	Z	_	27	punct	_
+26	alateadvuses	S	sg=sg|in=in	27	obl:lmod	_
+27	kinnistusid	V	sid=sid	24	conj	_
+28	,	Z	_	32	punct	_
+29	mööda	K	_	30	case	_
+30	selgroogu	S	sg=sg|p=p	32	obl:lmod	_
+31	alla	D	_	32	compound:prt	_
+32	kihutasid	V	sid=sid	24	conj	_
+33	,	Z	_	35	punct	_
+34	varvastes	S	pl=pl|in=in	35	obl:lmod	_
+35	kummitasid	V	sid=sid	24	conj	_
+36	ja	J	_	39	cc	_
+37	nina	S	sg=sg|p=p	39	obj	_
+38	sügelema	V	ma=ma	39	xcomp	_
+39	ajasid	V	sid=sid	24	conj	_
+40	.	Z	_	3	punct	_
+
+# sent_id = 10743384
+# text = Praegu tundub , et ükski eespool loetletud kolmest printsiibist Eestis ei toimi .
+1	Praegu	D	_	2	advmod:tmod	_
+2	tundub	V	b=b	0	root	_
+3	,	Z	_	12	punct	_
+4	et	J	_	12	mark	_
+5	ükski	N	sg=sg|n=n	12	nsubj	_
+6	eespool	D	_	7	advmod:lmod	_
+7	loetletud	V	tud=tud	8	acl	_
+8	kolmest	N	sg=sg|el=el	9	nummod	_
+9	printsiibist	S	sg=sg|el=el	12	obl:lmod	CHECK
+10	Eestis	H	sg=sg|in=in	12	obl:lmod	CHECK
+11	ei	V	neg=neg	12	aux	_
+12	toimi	V	o=o	2	csubj	_
+13	.	Z	_	2	punct	_
+
+# sent_id = 15239085
+# text = See rumal väide , et inimene arenes ahvist aastate käigus on sama ebatõene kui see , et jumal maailma seitsme päevaga lõi .
+1	See	P	sg=sg|n=n	3	det	_
+2	rumal	A	sg=sg|n=n	3	amod	_
+3	väide	S	sg=sg|n=n	0	root	_
+4	,	Z	_	7	punct	_
+5	et	J	_	7	mark	_
+6	inimene	S	sg=sg|n=n	7	nsubj	_
+7	arenes	V	s=s	3	acl	_
+8	ahvist	S	sg=sg|el=el	7	obl:lmod	CHECK
+9	aastate	S	pl=pl|g=g	7	obl:tmod	CHECK
+10	käigus	K	_	9	case	_
+11	on	V	b=b	13	cop	_
+12	sama	P	sg=sg|n=n	13	advmod	_
+13	ebatõene	A	sg=sg|n=n	7	conj	_
+14	kui	D	_	15	mark	_
+15	see	P	sg=sg|n=n	13	advcl	_
+16	,	Z	_	22	punct	_
+17	et	J	_	22	mark	_
+18	jumal	S	sg=sg|n=n	22	nsubj	_
+19	maailma	S	sg=sg|g=g	20	nmod	_
+20	seitsme	N	sg=sg|g=g	21	nummod	_
+21	päevaga	S	sg=sg|kom=kom	22	obl	_
+22	lõi	V	s=s	15	acl	_
+23	.	Z	_	3	punct	_
+
+# sent_id = 3318059
+# text = " Ärge rääkige sellest kellelegi ja jääge rahulikuks .
+1	"	Z	_	3	punct	_
+2	Ärge	V	neg=neg|ge=ge	3	aux	_
+3	rääkige	V	ge=ge	0	root	_
+4	sellest	P	sg=sg|el=el	3	obl:arg	CHECK
+5	kellelegi	P	sg=sg|all=all	3	obl	CHECK
+6	ja	J	_	7	cc	_
+7	jääge	V	ge=ge	3	conj	_
+8	rahulikuks	A	sg=sg|tr=tr	7	xcomp	_
+9	.	Z	_	3	punct	_
+
+# sent_id = 11636385
+# text = Läksin soojendusele , kui tagasi tulin , valisin kahest uuest paarist tunde järgi , lootes , et lumesadu lakkab .
+1	Läksin	V	sin=sin	0	root	_
+2	soojendusele	S	sg=sg|all=all	1	obl:lmod	_
+3	,	Z	_	6	punct	_
+4	kui	D	_	6	mark	_
+5	tagasi	D	_	6	compound:prt	_
+6	tulin	V	sin=sin	1	advcl	_
+7	,	Z	_	8	punct	_
+8	valisin	V	sin=sin	1	conj	_
+9	kahest	N	sg=sg|el=el	11	nummod	_
+10	uuest	A	sg=sg|el=el	11	amod	_
+11	paarist	S	sg=sg|el=el	8	obl:lmod	CHECK
+12	tunde	S	sg=sg|g=g	8	obl	CHECK
+13	järgi	K	_	12	case	_
+14	,	Z	_	15	punct	_
+15	lootes	V	des=des	8	advcl	_
+16	,	Z	_	19	punct	_
+17	et	J	_	19	mark	_
+18	lumesadu	S	sg=sg|n=n	19	nsubj	_
+19	lakkab	V	b=b	15	ccomp	_
+20	.	Z	_	1	punct	_
+
+# sent_id = 11083221
+# text = Aga kui ma külastasin autoga Tähtvere päevakeskust ja sealsest parklast väljasõidul peatusin , mõtlesin , kuidas sõita tagasi Näituse tänavale .
+1	Aga	J	_	4	cc	_
+2	kui	J	_	4	mark	_
+3	ma	P	sg=sg|n=n	4	nsubj	_
+4	külastasin	V	sin=sin	14	advcl	_
+5	autoga	S	sg=sg|kom=kom	4	obl	_
+6	Tähtvere	H	sg=sg|g=g	7	nmod	_
+7	päevakeskust	S	sg=sg|p=p	4	obj	_
+8	ja	J	_	12	cc	_
+9	sealsest	A	sg=sg|el=el	10	amod	_
+10	parklast	S	sg=sg|el=el	12	obl:lmod	CHECK
+11	väljasõidul	S	sg=sg|ad=ad	12	obl:lmod	CHECK
+12	peatusin	V	sin=sin	4	conj	_
+13	,	Z	_	4	punct	_
+14	mõtlesin	V	sin=sin	0	root	_
+15	,	Z	_	17	punct	_
+16	kuidas	D	_	17	mark	_
+17	sõita	V	da=da	14	ccomp	_
+18	tagasi	D	_	17	compound:prt	_
+19	Näituse	S	sg=sg|g=g	20	nmod	_
+20	tänavale	S	sg=sg|all=all	17	obl:lmod	_
+21	.	Z	_	14	punct	_
+
+# sent_id = 17346567
+# text = Võistluse tarvis võtsid varukimonod kaasa eile Tallinnast teele asunud vennad Marmeljukid .
+1	Võistluse	S	sg=sg|g=g	3	obl	_
+2	tarvis	K	_	1	case	_
+3	võtsid	V	sid=sid	0	root	_
+4	varukimonod	S	pl=pl|n=n	3	nsubj	_
+5	kaasa	D	_	3	compound:prt	_
+6	eile	D	_	3	advmod:tmod	_
+7	Tallinnast	H	sg=sg|el=el	9	obl:lmod	CHECK
+8	teele	S	sg=sg|all=all	9	obl:lmod	CHECK
+9	asunud	A	_	10	acl	_
+10	vennad	S	pl=pl|n=n	3	nsubj	_
+11	Marmeljukid	H	pl=pl|n=n	10	appos	_
+12	.	Z	_	3	punct	_
+
+# sent_id = 1730022
+# text = " Me räägime tavaliselt elust enesest .
+1	"	Z	_	3	punct	_
+2	Me	P	pl=pl|n=n	3	nsubj	_
+3	räägime	V	me=me	0	root	_
+4	tavaliselt	D	_	3	advmod:tmod	_
+5	elust	S	sg=sg|el=el	3	obl:arg	CHECK
+6	enesest	P	sg=sg|el=el	3	obl:arg	CHECK
+7	.	Z	_	3	punct	_
+
+# sent_id = 10585795
+# text = Tema ulatus küünib Lissabonist Vladivostokini , hõlmates 12 ajavööndit ja ligi 800 miljonit inimest .
+1	Tema	P	sg=sg|g=g	2	nmod	_
+2	ulatus	S	sg=sg|n=n	3	nsubj	_
+3	küünib	V	b=b	0	root	_
+4	Lissabonist	H	sg=sg|el=el	3	obl:lmod	CHECK
+5	Vladivostokini	H	sg=sg|ter=ter	3	obl:lmod	CHECK
+6	,	Z	_	7	punct	_
+7	hõlmates	V	des=des	3	advcl	_
+8	12	N	?=?	9	nummod	_
+9	ajavööndit	S	sg=sg|p=p	7	obj	_
+10	ja	J	_	14	cc	_
+11	ligi	D	_	12	advmod	_
+12	800	N	?=?	13	compound	_
+13	miljonit	N	sg=sg|p=p	14	nummod	_
+14	inimest	S	sg=sg|p=p	9	conj	_
+15	.	Z	_	3	punct	_
+
+# sent_id = 18136746
+# text = Kui USAs moodustab kolorektaalne vähk esmaavastatud pahaloomulistest kasvajatest meestel 12% ja naistel 13% , siis Eestis on vastavad arvud 9% ja 11% .
+1	Kui	D	_	3	mark	_
+2	USAs	Y	sg=sg|in=in	3	obl:lmod	_
+3	moodustab	V	b=b	20	advcl	_
+4	kolorektaalne	A	sg=sg|n=n	5	amod	_
+5	vähk	S	sg=sg|n=n	3	nsubj	_
+6	esmaavastatud	A	_	8	acl	_
+7	pahaloomulistest	A	pl=pl|el=el	8	amod	_
+8	kasvajatest	S	pl=pl|el=el	9	nmod	CHECK
+9	meestel	S	pl=pl|ad=ad	3	obl	CHECK
+10	12%	N	?=?	9	nummod	_
+11	ja	J	_	12	cc	_
+12	naistel	S	pl=pl|ad=ad	10	conj	_
+13	13%	N	?=?	12	orphan	_
+14	,	Z	_	3	punct	_
+15	siis	J	_	20	advmod	_
+16	Eestis	H	sg=sg|in=in	20	obl:lmod	_
+17	on	V	b=b	20	cop	_
+18	vastavad	A	pl=pl|n=n	19	acl	_
+19	arvud	S	pl=pl|n=n	20	nsubj:cop	_
+20	9%	N	?=?	0	root	_
+21	ja	J	_	22	cc	_
+22	11%	N	?=?	20	conj	_
+23	.	Z	_	20	punct	_
+
+# sent_id = 16210670
+# text = Juhul kui isik tegutseb füüsilisest isikust ettevõtjana Prantsusmaal ja teeb tasulist tööd mõnes teises liikmesriigis , v.a Luksemburgis .
+1	Juhul	S	sg=sg|ad=ad	4	obl	_
+2	kui	D	_	4	mark	_
+3	isik	S	sg=sg|n=n	4	nsubj	_
+4	tegutseb	V	b=b	0	root	_
+5	füüsilisest	A	sg=sg|el=el	6	amod	_
+6	isikust	S	sg=sg|el=el	4	obl:lmod	CHECK
+7	ettevõtjana	S	sg=sg|es=es	4	obl	CHECK
+8	Prantsusmaal	H	sg=sg|ad=ad	4	obl:lmod	_
+9	ja	J	_	10	cc	_
+10	teeb	V	b=b	4	conj	_
+11	tasulist	A	sg=sg|p=p	12	amod	_
+12	tööd	S	sg=sg|p=p	10	obj	_
+13	mõnes	P	sg=sg|in=in	15	det	_
+14	teises	O	sg=sg|in=in	15	det	_
+15	liikmesriigis	S	sg=sg|in=in	10	obl:lmod	_
+16	,	Z	_	18	punct	_
+17	v.a	Y	?=?	18	advmod	_
+18	Luksemburgis	H	sg=sg|in=in	15	conj	_
+19	.	Z	_	4	punct	_
+
+# sent_id = 9615384
+# text = Pärnumaal politsei ja ECS turvamehe vahel puhkenud konfliktis surus üks turvatöötajaga kaasas olnud meestest politseinikule noa kõrile , algatamisel on kriminaalasi .
+1	Pärnumaal	H	sg=sg|ad=ad	7	obl:lmod	_
+2	politsei	S	sg=sg|g=g	7	obl	_
+3	ja	J	_	5	cc	_
+4	ECS	Y	?=?	5	nmod	_
+5	turvamehe	S	sg=sg|g=g	2	conj	_
+6	vahel	K	_	2	case	_
+7	puhkenud	A	sg=sg|n=n	8	acl	_
+8	konfliktis	S	sg=sg|in=in	9	obl:lmod	_
+9	surus	V	s=s	0	root	_
+10	üks	P	sg=sg|n=n	9	nsubj	_
+11	turvatöötajaga	S	sg=sg|kom=kom	13	obl	_
+12	kaasas	D	_	13	advmod	_
+13	olnud	V	nud=nud	14	acl	_
+14	meestest	S	pl=pl|el=el	9	obl:arg	CHECK
+15	politseinikule	S	sg=sg|all=all	9	obl	CHECK
+16	noa	S	sg=sg|g=g	17	nmod	_
+17	kõrile	S	sg=sg|all=all	9	obl	_
+18	,	Z	_	19	punct	_
+19	algatamisel	S	sg=sg|ad=ad	9	conj	_
+20	on	V	b=b	19	cop	_
+21	kriminaalasi	S	sg=sg|n=n	19	nsubj:cop	_
+22	.	Z	_	9	punct	_
+
+# sent_id = 12930337
+# text = Kinnitamata andmetel meenutas maantee Krakowist Itaaliasse tipptunniaega .
+1	Kinnitamata	A	_	2	acl	_
+2	andmetel	S	pl=pl|ad=ad	3	obl	_
+3	meenutas	V	s=s	0	root	_
+4	maantee	S	sg=sg|g=g	3	nsubj	_
+5	Krakowist	H	sg=sg|el=el	3	obl:lmod	CHECK
+6	Itaaliasse	H	sg=sg|ill=ill	3	obl:lmod	CHECK
+7	tipptunniaega	S	adt=adt	3	obj	_
+8	.	Z	_	3	punct	_
+
+# sent_id = 647787
+# text = Rannasüdameks oleva ööklubi Sunset Club juht Meeli Pärna ütles , et kahel aastal suveks rannaliivale kerkinud õlgkatusega bangalo-baar saab tänu uuele puust mööblile ja rohelusele värske ilme .
+1	Rannasüdameks	S	sg=sg|tr=tr	2	obl	_
+2	oleva	A	sg=sg|g=g	3	acl	_
+3	ööklubi	S	sg=sg|g=g	6	nmod	_
+4	Sunset	H	sg=sg|n=n	3	appos	_
+5	Club	H	sg=sg|n=n	4	flat	_
+6	juht	S	sg=sg|n=n	9	nsubj	_
+7	Meeli	H	sg=sg|n=n	6	appos	_
+8	Pärna	H	sg=sg|g=g	7	flat	_
+9	ütles	V	s=s	0	root	_
+10	,	Z	_	19	punct	_
+11	et	J	_	19	mark	_
+12	kahel	N	sg=sg|ad=ad	13	nummod	_
+13	aastal	S	sg=sg|ad=ad	16	obl:tmod	_
+14	suveks	S	sg=sg|tr=tr	16	obl:tmod	_
+15	rannaliivale	S	sg=sg|all=all	16	obl:lmod	_
+16	kerkinud	A	_	17	acl	_
+17	õlgkatusega	S	sg=sg|kom=kom	18	nmod	_
+18	bangalo-baar	S	sg=sg|n=n	19	nsubj	_
+19	saab	V	b=b	9	ccomp	_
+20	tänu	K	_	22	case	_
+21	uuele	A	sg=sg|all=all	22	amod	_
+22	puust	S	sg=sg|el=el	19	obl:lmod	CHECK
+23	mööblile	S	sg=sg|all=all	19	obl	CHECK
+24	ja	J	_	25	cc	_
+25	rohelusele	S	sg=sg|all=all	23	conj	_
+26	värske	A	sg=sg|n=n	27	amod	_
+27	ilme	S	sg=sg|n=n	19	obj	_
+28	.	Z	_	9	punct	_
+
+# sent_id = 2264441
+# text = " Ostja ei kaota Primo müügist Prismale midagi - Prisma on tugev kauplustekett , " kinnitas Remmelkoor .
+1	"	Z	_	4	punct	_
+2	Ostja	S	sg=sg|n=n	4	nsubj	_
+3	ei	V	neg=neg	4	aux	_
+4	kaota	V	o=o	16	ccomp	_
+5	Primo	H	sg=sg|n=n	6	nmod	_
+6	müügist	S	sg=sg|el=el	4	obl:lmod	CHECK
+7	Prismale	S	sg=sg|all=all	4	obl	CHECK
+8	midagi	P	sg=sg|p=p	4	obj	_
+9	-	Z	_	13	punct	_
+10	Prisma	S	sg=sg|n=n	13	nsubj:cop	_
+11	on	V	vad=vad	13	cop	_
+12	tugev	A	sg=sg|n=n	13	amod	_
+13	kauplustekett	S	sg=sg|n=n	4	parataxis	_
+14	,	Z	_	4	punct	_
+15	"	Z	_	4	punct	_
+16	kinnitas	V	s=s	0	root	_
+17	Remmelkoor	H	sg=sg|n=n	16	nsubj	_
+18	.	Z	_	16	punct	_
+
+# sent_id = 5844893
+# text = Kujutame ette , et kogu jama taga ei ole võimalik tuvastada ühegi riigi ega konkreetse organisatsiooni kuritahtlikku tegevust , vaid rünnakuid organiseerivad üksikud juhuslikud inimesed , kes ise liiguvad eri riikides ühest avalikust internetipunktist teise .
+1	Kujutame	V	me=me	0	root	_
+2	ette	D	_	1	compound:prt	_
+3	,	Z	_	10	punct	_
+4	et	J	_	10	mark	_
+5	kogu	A	_	6	det	_
+6	jama	S	sg=sg|n=n	10	obl	_
+7	taga	D	_	6	case	_
+8	ei	V	neg=neg	10	aux	_
+9	ole	V	o=o	10	cop	_
+10	võimalik	A	sg=sg|n=n	1	ccomp	_
+11	tuvastada	V	da=da	10	csubj:cop	_
+12	ühegi	N	sg=sg|g=g	13	det	_
+13	riigi	S	sg=sg|g=g	18	nmod	_
+14	ega	J	_	16	cc	_
+15	konkreetse	A	sg=sg|g=g	16	amod	_
+16	organisatsiooni	S	sg=sg|g=g	13	conj	_
+17	kuritahtlikku	A	sg=sg|p=p	18	amod	_
+18	tegevust	S	sg=sg|p=p	11	obj	_
+19	,	Z	_	22	punct	_
+20	vaid	J	_	22	cc	_
+21	rünnakuid	S	pl=pl|p=p	22	obj	_
+22	organiseerivad	V	vad=vad	10	conj	_
+23	üksikud	A	pl=pl|n=n	25	amod	_
+24	juhuslikud	A	pl=pl|n=n	25	amod	_
+25	inimesed	S	pl=pl|n=n	22	nsubj	_
+26	,	Z	_	29	punct	_
+27	kes	P	sg=sg|n=n	29	nsubj	_
+28	ise	P	pl=pl|n=n	27	nmod	_
+29	liiguvad	V	vad=vad	25	acl:relcl	_
+30	eri	A	_	31	amod	_
+31	riikides	S	pl=pl|in=in	29	obl:lmod	_
+32	ühest	P	sg=sg|el=el	34	det	_
+33	avalikust	A	sg=sg|el=el	34	amod	_
+34	internetipunktist	S	sg=sg|el=el	29	obl:arg	CHECK
+35	teise	O	adt=adt	34	nmod	CHECK
+36	.	Z	_	1	punct	_
+
+# sent_id = 8743262
+# text = Palju polnud ju vaja , sest ansamblitest , mis õhtust õhtusse mängivad kellegi teise lugusid , kubiseb kogu ilm , Eestigi pole erand .
+1	Palju	D	_	2	advmod	_
+2	polnud	V	neg=neg|nud=nud	0	root	_
+3	ju	D	_	2	advmod	_
+4	vaja	D	_	2	compound:prt	_
+5	,	Z	_	17	punct	_
+6	sest	J	_	17	mark	_
+7	ansamblitest	S	pl=pl|el=el	17	obl	_
+8	,	Z	_	12	punct	_
+9	mis	P	sg=sg|n=n	12	nsubj	_
+10	õhtust	S	sg=sg|el=el	12	obl	CHECK
+11	õhtusse	S	sg=sg|ill=ill	12	obl:lmod	CHECK
+12	mängivad	V	vad=vad	7	acl:relcl	_
+13	kellegi	P	sg=sg|g=g	15	nmod	_
+14	teise	O	sg=sg|g=g	15	det	_
+15	lugusid	S	pl=pl|p=p	12	obj	_
+16	,	Z	_	17	punct	_
+17	kubiseb	V	b=b	2	conj	_
+18	kogu	A	_	19	det	_
+19	ilm	S	sg=sg|n=n	17	nsubj	_
+20	,	Z	_	23	punct	_
+21	Eestigi	H	sg=sg|n=n	23	nsubj:cop	_
+22	pole	V	neg=neg|o=o	23	cop	_
+23	erand	S	sg=sg|n=n	17	conj	_
+24	.	Z	_	2	punct	_
+
+# sent_id = 2992796
+# text = Bergasse'i sõnul kulutab sakslane keskmiselt 3% oma sissetulekust energiakulutustele , kuid idaeurooplane 10-15 protsenti , seega on energia hind väga oluline teema endistes N-Liidu riikides , sealhulgas Eestis .
+1	Bergasse'i	H	sg=sg|g=g	2	nmod	_
+2	sõnul	S	pl=pl|ad=ad	3	obl	_
+3	kulutab	V	b=b	0	root	_
+4	sakslane	S	sg=sg|n=n	3	nsubj	_
+5	keskmiselt	D	_	3	advmod	_
+6	3%	N	?=?	8	nummod	_
+7	oma	P	sg=sg|g=g	8	nmod	_
+8	sissetulekust	S	sg=sg|el=el	3	obl:arg	CHECK
+9	energiakulutustele	S	pl=pl|all=all	8	nmod	CHECK
+10	,	Z	_	12	punct	_
+11	kuid	J	_	12	cc	_
+12	idaeurooplane	S	sg=sg|n=n	3	conj	_
+13	10	N	?=?	16	nummod	_
+14	-	Z	_	15	punct	_
+15	15	N	?=?	13	flat	_
+16	protsenti	S	sg=sg|p=p	12	orphan	_
+17	,	Z	_	24	punct	_
+18	seega	D	_	24	advmod	_
+19	on	V	b=b	24	cop	_
+20	energia	S	sg=sg|g=g	21	nmod	_
+21	hind	S	sg=sg|n=n	24	nsubj:cop	_
+22	väga	D	_	23	advmod	_
+23	oluline	A	sg=sg|n=n	24	amod	_
+24	teema	S	sg=sg|n=n	3	conj	_
+25	endistes	A	pl=pl|in=in	27	amod	_
+26	N-Liidu	H	sg=sg|g=g	27	nmod	_
+27	riikides	S	pl=pl|in=in	24	obl:lmod	_
+28	,	Z	_	30	punct	_
+29	sealhulgas	D	_	30	advmod	_
+30	Eestis	H	sg=sg|in=in	27	conj	_
+31	.	Z	_	3	punct	_
+
+# sent_id = 2562497
+# text = Politseiameti pressiesindaja Kadri Palta ütles neljapäeval Eesti Päevalehele , et sellist pakkumist pole amet hoolimata kuuldustest Otsaltile teinud .
+1	Politseiameti	S	sg=sg|g=g	2	nmod	_
+2	pressiesindaja	S	sg=sg|n=n	5	nsubj	_
+3	Kadri	H	sg=sg|n=n	2	appos	_
+4	Palta	H	sg=sg|n=n	3	flat	_
+5	ütles	V	s=s	0	root	_
+6	neljapäeval	S	sg=sg|ad=ad	5	obl:tmod	_
+7	Eesti	H	sg=sg|g=g	8	nmod	_
+8	Päevalehele	H	sg=sg|all=all	5	obl	_
+9	,	Z	_	18	punct	_
+10	et	J	_	18	mark	_
+11	sellist	P	sg=sg|p=p	12	det	_
+12	pakkumist	S	sg=sg|p=p	18	obj	_
+13	pole	V	neg=neg|o=o	18	aux	_
+14	amet	S	sg=sg|n=n	18	nsubj	_
+15	hoolimata	K	_	16	case	_
+16	kuuldustest	S	pl=pl|el=el	18	obl:arg	CHECK
+17	Otsaltile	H	sg=sg|all=all	18	obl	CHECK
+18	teinud	A	sg=sg|n=n	5	ccomp	_
+19	.	Z	_	5	punct	_
+
+# sent_id = 4175300
+# text = Pidasin siinkohal silmas Pohlaku elupõlist rivaali Viktor Levadat , kelle hääl kohalikus jalgpallielus Aivari omale ajast aega alla jääb .
+1	Pidasin	V	sin=sin	0	root	_
+2	siinkohal	D	_	1	advmod	_
+3	silmas	S	sg=sg|in=in	1	compound:idiom	_
+4	Pohlaku	H	sg=sg|g=g	6	nmod	_
+5	elupõlist	A	sg=sg|p=p	6	amod	_
+6	rivaali	S	sg=sg|p=p	1	obj	_
+7	Viktor	H	sg=sg|n=n	6	appos	_
+8	Levadat	H	sg=sg|n=n	7	flat	_
+9	,	Z	_	11	punct	_
+10	kelle	P	pl=pl|g=g	11	nmod	_
+11	hääl	S	sg=sg|n=n	19	nsubj	_
+12	kohalikus	A	sg=sg|in=in	13	amod	_
+13	jalgpallielus	S	sg=sg|in=in	19	obl:lmod	_
+14	Aivari	H	sg=sg|g=g	13	appos	_
+15	omale	P	sg=sg|all=all	16	nmod	_
+16	ajast	S	sg=sg|el=el	19	obl:tmod	CHECK
+17	aega	S	sg=sg|p=p	19	obl	CHECK
+18	alla	D	_	19	compound:prt	_
+19	jääb	V	b=b	7	acl:relcl	_
+20	.	Z	_	1	punct	_
+
+# sent_id = 17221974
+# text = Vastane langes Marko puudutusest murule justkui surnu .
+1	Vastane	S	sg=sg|n=n	2	nsubj	_
+2	langes	V	s=s	0	root	_
+3	Marko	H	sg=sg|n=n	4	nmod	_
+4	puudutusest	S	sg=sg|el=el	2	obl:lmod	CHECK
+5	murule	S	sg=sg|all=all	2	obl:lmod	CHECK
+6	justkui	J	_	7	mark	_
+7	surnu	S	sg=sg|g=g	2	advcl	_
+8	.	Z	_	2	punct	_
+
+# sent_id = 7892539
+# text = Selles mõttes eristub psühholoogiast tervikuna eriti selgelt angloameerika psühholoogiateadus , mis tahtega kui inimese psüühika valdkonda kuuluva iseseisva nähtusega reeglina ei tegele , 365 kuid tahte mõistet vältivaid ja selle asemel inimese aktiivsuse põhjusi motiividega seletavaid käsitlusi võib leida ka eesti psühholoogiast .
+1	Selles	P	sg=sg|in=in	2	det	_
+2	mõttes	S	sg=sg|in=in	3	obl	_
+3	eristub	V	b=b	0	root	_
+4	psühholoogiast	S	sg=sg|el=el	5	nmod	CHECK
+5	tervikuna	S	sg=sg|es=es	3	obl	CHECK
+6	eriti	D	_	7	advmod	_
+7	selgelt	D	_	8	advmod	_
+8	angloameerika	G	_	9	amod	_
+9	psühholoogiateadus	S	sg=sg|n=n	3	nsubj	_
+10	,	Z	_	22	punct	_
+11	mis	P	sg=sg|n=n	22	nsubj	_
+12	tahtega	S	sg=sg|kom=kom	22	obl	_
+13	kui	D	_	22	mark	_
+14	inimese	S	sg=sg|g=g	15	nmod	_
+15	psüühika	S	sg=sg|g=g	16	nmod	_
+16	valdkonda	S	adt=adt	17	obj	_
+17	kuuluva	A	sg=sg|g=g	19	acl	_
+18	iseseisva	A	sg=sg|g=g	19	acl	_
+19	nähtusega	S	sg=sg|kom=kom	20	nmod	_
+20	reeglina	S	sg=sg|es=es	22	obl	_
+21	ei	V	neg=neg	22	aux	_
+22	tegele	V	o=o	9	acl:relcl	_
+23	,	Z	_	28	punct	_
+24	365	N	?=?	27	nummod	_
+25	kuid	J	_	28	cc	_
+26	tahte	S	sg=sg|g=g	27	nmod	_
+27	mõistet	S	sg=sg|p=p	28	obj	_
+28	vältivaid	A	pl=pl|p=p	22	conj	_
+29	ja	J	_	39	cc	_
+30	selle	P	sg=sg|g=g	36	obl	_
+31	asemel	K	_	30	case	_
+32	inimese	S	sg=sg|g=g	33	nmod	_
+33	aktiivsuse	S	sg=sg|g=g	34	nmod	_
+34	põhjusi	S	pl=pl|p=p	39	obj	_
+35	motiividega	S	pl=pl|kom=kom	36	obl	_
+36	seletavaid	A	pl=pl|p=p	37	acl	_
+37	käsitlusi	S	pl=pl|p=p	39	obj	_
+38	võib	V	b=b	39	aux	_
+39	leida	V	da=da	22	conj	_
+40	ka	D	_	42	advmod	_
+41	eesti	G	_	42	amod	_
+42	psühholoogiast	S	sg=sg|el=el	39	obl:arg	_
+43	.	Z	_	3	punct	_
+
+# sent_id = 4409909
+# text = Pöialt ei hoia ma neist kummalegi : Pitkämäkile ei ütle ma tere ka , Thorkildsenile ütlen korra aastas .
+1	Pöialt	S	sg=sg|p=p	3	obl:arg	_
+2	ei	V	neg=neg	3	aux	_
+3	hoia	V	o=o	0	root	_
+4	ma	P	sg=sg|n=n	3	nsubj	_
+5	neist	P	pl=pl|el=el	6	det	CHECK
+6	kummalegi	P	sg=sg|all=all	3	obl:arg	CHECK
+7	:	Z	_	10	punct	_
+8	Pitkämäkile	H	sg=sg|n=n	10	obl	_
+9	ei	V	neg=neg	10	aux	_
+10	ütle	V	o=o	3	parataxis	_
+11	ma	P	sg=sg|n=n	10	nsubj	_
+12	tere	S	sg=sg|g=g	10	obj	_
+13	ka	D	_	10	advmod	_
+14	,	Z	_	16	punct	_
+15	Thorkildsenile	H	sg=sg|g=g	16	obl	_
+16	ütlen	V	n=n	10	conj	_
+17	korra	S	sg=sg|g=g	16	obl	_
+18	aastas	S	sg=sg|in=in	17	nmod	_
+19	.	Z	_	3	punct	_
+
+# sent_id = 14019995
+# text = Samuti väitis ta kaljukindlalt : « Minu abikaasa lubas pulmaööl , et annab poole oma varandusest mulle . »
+1	Samuti	D	_	2	advmod	_
+2	väitis	V	s=s	0	root	_
+3	ta	P	sg=sg|n=n	2	nsubj	_
+4	kaljukindlalt	D	_	2	advmod	_
+5	:	Z	_	9	punct	_
+6	«	Z	_	9	punct	_
+7	Minu	P	sg=sg|g=g	8	nmod	_
+8	abikaasa	S	sg=sg|n=n	9	nsubj	_
+9	lubas	V	s=s	2	ccomp	_
+10	pulmaööl	S	sg=sg|ad=ad	9	obl	_
+11	,	Z	_	13	punct	_
+12	et	J	_	13	mark	_
+13	annab	V	b=b	9	ccomp	_
+14	poole	N	sg=sg|g=g	13	obj	_
+15	oma	P	sg=sg|g=g	16	nmod	_
+16	varandusest	S	sg=sg|el=el	14	nmod	CHECK
+17	mulle	P	sg=sg|all=all	13	obl	CHECK
+18	.	Z	_	9	punct	_
+19	»	Z	_	2	punct	_
+
+# sent_id = 13632855
+# text = Ühisdeklaratsioon kalavarude haldamise kohta vetes , mis jäävad 62. laiuskraadist põhja poole
+1	Ühisdeklaratsioon	S	sg=sg|n=n	0	root	_
+2	kalavarude	S	pl=pl|g=g	3	nmod	_
+3	haldamise	S	sg=sg|g=g	1	nmod	_
+4	kohta	K	_	3	case	_
+5	vetes	S	pl=pl|in=in	1	nmod	_
+6	,	Z	_	8	punct	_
+7	mis	P	pl=pl|n=n	8	nsubj	_
+8	jäävad	V	vad=vad	5	acl:relcl	_
+9	62.	O	?=?	10	amod	_
+10	laiuskraadist	S	sg=sg|el=el	8	obl:tmod	CHECK
+11	põhja	S	sg=sg|g=g	8	obl:lmod	CHECK
+12	poole	K	_	11	case	_
+
+# sent_id = 6242685
+# text = Algatus vaatab erandina enamikust praegustest " revolutsioonilistest " haridusideedest aastakümne taha , hõlmab ühte terviklikku haridusprobleemi ja teeb seda ausa , ehkki ehmatava haardega - infrastruktuuri on vaja investeerida ca 6 miljardit krooni .
+1	Algatus	S	sg=sg|n=n	2	nsubj	_
+2	vaatab	V	b=b	0	root	_
+3	erandina	S	sg=sg|es=es	2	obl	_
+4	enamikust	S	sg=sg|el=el	2	obl:lmod	_
+5	praegustest	A	pl=pl|el=el	9	amod	_
+6	"	Z	_	7	punct	_
+7	revolutsioonilistest	A	pl=pl|el=el	9	amod	_
+8	"	Z	_	7	punct	_
+9	haridusideedest	S	pl=pl|el=el	2	obl:arg	CHECK
+10	aastakümne	S	sg=sg|g=g	9	nmod	CHECK
+11	taha	K	_	10	case	_
+12	,	Z	_	13	punct	_
+13	hõlmab	V	b=b	2	conj	_
+14	ühte	P	adt=adt	16	nummod	_
+15	terviklikku	A	adt=adt	16	amod	_
+16	haridusprobleemi	S	adt=adt	13	obj	_
+17	ja	J	_	18	cc	_
+18	teeb	V	b=b	2	conj	_
+19	seda	P	sg=sg|p=p	18	obj	_
+20	ausa	A	sg=sg|g=g	24	amod	_
+21	,	Z	_	24	punct	_
+22	ehkki	J	_	24	mark	_
+23	ehmatava	A	sg=sg|g=g	24	acl	_
+24	haardega	S	sg=sg|kom=kom	18	obl	_
+25	-	Z	_	27	punct	_
+26	infrastruktuuri	S	sg=sg|g=g	29	obj	_
+27	on	V	vad=vad	18	parataxis	_
+28	vaja	D	_	27	compound:prt	_
+29	investeerida	V	da=da	27	csubj	_
+30	ca	Y	?=?	31	advmod	_
+31	6	N	?=?	32	compound	_
+32	miljardit	N	sg=sg|p=p	33	nummod	_
+33	krooni	S	sg=sg|p=p	29	obj	_
+34	.	Z	_	2	punct	_
+
+# sent_id = 7546714
+# text = Nii Daugava jõe kui ka Soome lahe ääres voolab vesi kraanist keedupottidesse ja kohvikannudesse , vannidesse ja pesukaussidesse .
+1	Nii	D	_	3	cc:preconj	_
+2	Daugava	H	sg=sg|g=g	3	nmod	_
+3	jõe	S	sg=sg|g=g	9	obl:lmod	_
+4	kui	D	_	7	cc	_
+5	ka	D	_	7	advmod	_
+6	Soome	H	sg=sg|g=g	7	nmod	_
+7	lahe	S	sg=sg|g=g	3	conj	_
+8	ääres	K	_	3	case	_
+9	voolab	V	b=b	0	root	_
+10	vesi	S	sg=sg|n=n	9	nsubj	_
+11	kraanist	S	sg=sg|el=el	9	obl:lmod	CHECK
+12	keedupottidesse	S	pl=pl|ill=ill	11	nmod	CHECK
+13	ja	J	_	14	cc	_
+14	kohvikannudesse	S	pl=pl|ill=ill	12	conj	_
+15	,	Z	_	16	punct	_
+16	vannidesse	S	pl=pl|ill=ill	12	conj	_
+17	ja	J	_	18	cc	_
+18	pesukaussidesse	S	pl=pl|ill=ill	12	conj	_
+19	.	Z	_	9	punct	_
+
+# sent_id = 3256611
+# text = " Mul on vaja juurdeehitust , " selgitas Ukrainast Eestisse kolinud Maria , kellel lasub kohustus juba juuni alguses labidas maasse lüüa ning seda ta ka teha lubab .
+1	"	Z	_	3	punct	_
+2	Mul	P	sg=sg|ad=ad	3	obl	_
+3	on	V	b=b	8	ccomp	_
+4	vaja	D	_	3	compound:prt	_
+5	juurdeehitust	S	sg=sg|p=p	3	nsubj	_
+6	,	Z	_	3	punct	_
+7	"	Z	_	3	punct	_
+8	selgitas	V	s=s	0	root	_
+9	Ukrainast	H	sg=sg|el=el	11	obl:lmod	CHECK
+10	Eestisse	H	sg=sg|ill=ill	11	obl:lmod	CHECK
+11	kolinud	A	pl=pl|n=n	12	acl	_
+12	Maria	H	sg=sg|n=n	8	nsubj	_
+13	,	Z	_	15	punct	_
+14	kellel	P	sg=sg|ad=ad	15	obl	_
+15	lasub	V	b=b	12	acl:relcl	_
+16	kohustus	S	sg=sg|n=n	15	nsubj	_
+17	juba	D	_	18	advmod	_
+18	juuni	S	sg=sg|g=g	19	nmod	_
+19	alguses	S	sg=sg|in=in	22	obl:tmod	_
+20	labidas	S	sg=sg|in=in	22	obl:lmod	_
+21	maasse	S	sg=sg|ill=ill	22	obl:lmod	_
+22	lüüa	V	da=da	16	acl	_
+23	ning	J	_	28	cc	_
+24	seda	P	sg=sg|p=p	27	obj	_
+25	ta	P	sg=sg|n=n	28	nsubj	_
+26	ka	D	_	27	advmod	_
+27	teha	V	da=da	28	xcomp	_
+28	lubab	V	b=b	15	conj	_
+29	.	Z	_	8	punct	_
+
+# sent_id = 2176769
+# text = Täiuslik õnn on see , kui " Teletaip " on pühapäeva õhtul eetris ning kõrghoonete elamukvartalites jalutades paistab igast aknast telekas , millest vaadatakse seda saadet .
+1	Täiuslik	A	sg=sg|n=n	2	amod	_
+2	õnn	S	sg=sg|n=n	4	nsubj:cop	_
+3	on	V	b=b	4	cop	_
+4	see	P	sg=sg|n=n	0	root	_
+5	,	Z	_	13	punct	_
+6	kui	J	_	13	mark	_
+7	"	Z	_	8	punct	_
+8	Teletaip	S	sg=sg|n=n	13	nsubj:cop	_
+9	"	Z	_	8	punct	_
+10	on	V	b=b	13	cop	_
+11	pühapäeva	S	sg=sg|g=g	12	nmod	_
+12	õhtul	S	sg=sg|ad=ad	13	obl:tmod	_
+13	eetris	S	sg=sg|in=in	4	acl	_
+14	ning	J	_	18	cc	_
+15	kõrghoonete	S	pl=pl|g=g	16	nmod	_
+16	elamukvartalites	S	pl=pl|in=in	17	obl:lmod	_
+17	jalutades	V	des=des	18	advcl	_
+18	paistab	V	b=b	13	conj	_
+19	igast	P	sg=sg|el=el	20	det	_
+20	aknast	S	sg=sg|el=el	18	obl:arg	CHECK
+21	telekas	S	sg=sg|in=in	18	nsubj	CHECK
+22	,	Z	_	24	punct	_
+23	millest	P	sg=sg|el=el	24	obl:arg	_
+24	vaadatakse	V	takse=takse	21	acl:relcl	_
+25	seda	P	sg=sg|p=p	26	det	_
+26	saadet	S	sg=sg|p=p	24	obj	_
+27	.	Z	_	4	punct	_
+
+# sent_id = 16738820
+# text = Noh , nad peavad ju alandavaks , kui Brad hakkab helistama Hanksi mänedžerile või peilima Hanksi , et räägi nüüd sellest mulle .
+1	Noh	D	_	4	discourse	_
+2	,	Z	_	4	punct	_
+3	nad	P	pl=pl|n=n	4	nsubj	_
+4	peavad	V	vad=vad	0	root	_
+5	ju	D	_	4	advmod	_
+6	alandavaks	A	sg=sg|tr=tr	4	xcomp	_
+7	,	Z	_	10	punct	_
+8	kui	J	_	10	mark	_
+9	Brad	H	pl=pl|n=n	10	nsubj	_
+10	hakkab	V	b=b	4	advcl	_
+11	helistama	V	ma=ma	10	xcomp	_
+12	Hanksi	H	sg=sg|g=g	13	nmod	_
+13	mänedžerile	S	sg=sg|all=all	11	obl:lmod	_
+14	või	J	_	15	cc	_
+15	peilima	V	ma=ma	11	conj	_
+16	Hanksi	H	sg=sg|n=n	15	obj	_
+17	,	Z	_	19	punct	_
+18	et	J	_	19	mark	_
+19	räägi	V	o=o	15	advcl	_
+20	nüüd	D	_	19	advmod:tmod	_
+21	sellest	P	sg=sg|el=el	19	obl:arg	CHECK
+22	mulle	P	sg=sg|all=all	19	obl	CHECK
+23	.	Z	_	4	punct	_
+
+# sent_id = 441884
+# text = Rumma mängib algavast hooajast klubis Tallinna Ülikoolid-A .
+1	Rumma	H	sg=sg|n=n	2	nsubj	_
+2	mängib	V	b=b	0	root	_
+3	algavast	A	sg=sg|el=el	4	acl	_
+4	hooajast	S	sg=sg|el=el	2	obl:lmod	CHECK
+5	klubis	S	sg=sg|in=in	2	obl:lmod	CHECK
+6	Tallinna	H	sg=sg|g=g	7	nmod	_
+7	Ülikoolid-A	Y	?=?	2	obl:lmod	_
+8	.	Z	_	2	punct	_
+
+# sent_id = 2213207
+# text = Kanniku sõnul on hoolimata peatsest ühinemisest erakonnale esimeest vaja , sest Parempoolsetel on lepingulisi kohustusi , samuti on pooleli kohtuvaidlus erakonna registreerimiseks .
+1	Kanniku	H	sg=sg|g=g	2	nmod	_
+2	sõnul	S	pl=pl|ad=ad	3	obl	_
+3	on	V	b=b	0	root	_
+4	hoolimata	K	_	6	case	_
+5	peatsest	A	sg=sg|el=el	6	amod	_
+6	ühinemisest	S	sg=sg|el=el	3	obl:arg	CHECK
+7	erakonnale	S	sg=sg|all=all	3	obl	CHECK
+8	esimeest	S	sg=sg|p=p	3	nsubj	_
+9	vaja	D	_	3	compound:prt	_
+10	,	Z	_	12	punct	_
+11	sest	J	_	12	mark	_
+12	Parempoolsetel	H	pl=pl|ad=ad	3	advcl	_
+13	on	V	b=b	12	cop	_
+14	lepingulisi	A	pl=pl|p=p	15	amod	_
+15	kohustusi	S	pl=pl|p=p	12	nsubj:cop	_
+16	,	Z	_	19	punct	_
+17	samuti	D	_	19	advmod	_
+18	on	V	vad=vad	19	cop	_
+19	pooleli	D	_	12	conj	_
+20	kohtuvaidlus	S	sg=sg|n=n	19	nsubj:cop	_
+21	erakonna	S	sg=sg|g=g	22	nmod	_
+22	registreerimiseks	S	sg=sg|tr=tr	20	nmod	_
+23	.	Z	_	3	punct	_
+
+# sent_id = 6541882
+# text = 22. november ( Ärileht Online ) - Täna toimunud koosolekul nimetas Eesti Energia nõukogu alates 1. detsembrist ametisse ettevõtte uue juhatuse .
+1	22.	O	?=?	2	amod	_
+2	november	S	sg=sg|n=n	11	nsubj	_
+3	(	Z	_	4	punct	_
+4	Ärileht	H	sg=sg|n=n	2	parataxis	_
+5	Online	H	sg=sg|n=n	4	flat	_
+6	)	Z	_	4	punct	_
+7	-	Z	_	4	punct	_
+8	Täna	D	_	9	advmod:tmod	_
+9	toimunud	A	pl=pl|n=n	10	acl	_
+10	koosolekul	S	sg=sg|ad=ad	11	obl:lmod	_
+11	nimetas	V	s=s	0	root	_
+12	Eesti	H	sg=sg|g=g	13	nmod	_
+13	Energia	H	sg=sg|g=g	14	nmod	_
+14	nõukogu	S	sg=sg|n=n	11	nsubj	_
+15	alates	K	_	17	case	_
+16	1.	O	?=?	17	amod	_
+17	detsembrist	S	sg=sg|el=el	11	obl:tmod	CHECK
+18	ametisse	S	sg=sg|ill=ill	11	obl:lmod	CHECK
+19	ettevõtte	S	sg=sg|g=g	21	nmod	_
+20	uue	A	sg=sg|g=g	21	amod	_
+21	juhatuse	S	sg=sg|g=g	11	obj	_
+22	.	Z	_	11	punct	_
+
+# sent_id = 13815948
+# text = Kui küsida kunagise peaministri käest , millised eredamad seigad tollest kolmest pingepäevast tal kõigepealt meenuvad , mainib Savisaar kõhklemata esimesena teletorni .
+1	Kui	J	_	2	mark	_
+2	küsida	V	da=da	17	advcl	_
+3	kunagise	A	sg=sg|g=g	4	amod	_
+4	peaministri	S	sg=sg|g=g	2	obl	_
+5	käest	K	_	4	case	_
+6	,	Z	_	15	punct	_
+7	millised	P	pl=pl|n=n	9	amod	_
+8	eredamad	C	pl=pl|n=n	9	amod	_
+9	seigad	S	pl=pl|n=n	15	nsubj	_
+10	tollest	P	sg=sg|el=el	12	det	_
+11	kolmest	N	sg=sg|el=el	12	nummod	_
+12	pingepäevast	S	sg=sg|el=el	15	obl:tmod	CHECK
+13	tal	P	sg=sg|ad=ad	15	obl	CHECK
+14	kõigepealt	D	_	15	advmod:tmod	_
+15	meenuvad	V	vad=vad	4	acl:relcl	_
+16	,	Z	_	15	punct	_
+17	mainib	V	b=b	0	root	_
+18	Savisaar	H	sg=sg|n=n	17	nsubj	_
+19	kõhklemata	D	_	17	advmod	_
+20	esimesena	O	sg=sg|es=es	17	obl	_
+21	teletorni	S	sg=sg|g=g	17	obj	_
+22	.	Z	_	17	punct	_
+
+# sent_id = 15129916
+# text = Ja polegi võtta praegu müttab ta hommikust õhtuni Tartus Jaama tänava pargis ja teeb « Hulkur Rasmuse » proove .
+1	Ja	J	_	2	cc	_
+2	polegi	V	neg=neg|o=o	0	root	_
+3	võtta	V	da=da	2	csubj	_
+4	praegu	D	_	5	advmod:tmod	_
+5	müttab	V	b=b	2	csubj	_
+6	ta	P	sg=sg|n=n	5	nsubj	_
+7	hommikust	S	sg=sg|el=el	8	nmod	CHECK
+8	õhtuni	S	sg=sg|ter=ter	5	obl:tmod	CHECK
+9	Tartus	H	sg=sg|in=in	5	obl:lmod	_
+10	Jaama	H	sg=sg|g=g	11	nmod	_
+11	tänava	S	sg=sg|g=g	12	nmod	_
+12	pargis	S	sg=sg|in=in	5	obl:lmod	_
+13	ja	J	_	14	cc	_
+14	teeb	V	b=b	5	conj	_
+15	«	Z	_	16	punct	_
+16	Hulkur	H	sg=sg|n=n	19	nmod	_
+17	Rasmuse	H	sg=sg|g=g	16	flat	_
+18	»	Z	_	19	punct	_
+19	proove	S	pl=pl|p=p	14	obj	_
+20	.	Z	_	2	punct	_
+
+# sent_id = 7578680
+# text = Ja kokkuvõttes ei ole need vahendid millegi muu teenistuses peale iseenda ega räägi millestki muust peale iseenda .
+1	Ja	J	_	9	cc	_
+2	kokkuvõttes	S	sg=sg|in=in	9	obl	_
+3	ei	V	neg=neg	9	aux	_
+4	ole	V	o=o	9	cop	_
+5	need	P	pl=pl|n=n	6	det	_
+6	vahendid	S	pl=pl|n=n	9	nsubj:cop	_
+7	millegi	P	sg=sg|g=g	9	nmod	_
+8	muu	P	sg=sg|g=g	9	amod	_
+9	teenistuses	S	sg=sg|in=in	0	root	_
+10	peale	K	_	11	case	_
+11	iseenda	P	sg=sg|g=g	9	nmod	_
+12	ega	J	_	13	cc	_
+13	räägi	V	o=o	9	conj	_
+14	millestki	P	sg=sg|el=el	13	obl	CHECK
+15	muust	P	sg=sg|el=el	13	obl:arg	CHECK
+16	peale	K	_	17	case	_
+17	iseenda	P	sg=sg|g=g	13	obl	_
+18	.	Z	_	9	punct	_
+
+# sent_id = 8274929
+# text = " Jätkame neid traditsioone , mis Niina Ilissoni aegadest Jandalisse jäänud .
+1	"	Z	_	2	punct	_
+2	Jätkame	V	me=me	0	root	_
+3	neid	P	pl=pl|p=p	4	det	_
+4	traditsioone	S	pl=pl|p=p	2	obj	_
+5	,	Z	_	11	punct	_
+6	mis	P	pl=pl|n=n	11	nsubj	_
+7	Niina	H	sg=sg|n=n	8	nmod	_
+8	Ilissoni	H	sg=sg|g=g	9	nmod	_
+9	aegadest	S	pl=pl|el=el	11	obl:tmod	CHECK
+10	Jandalisse	H	sg=sg|ill=ill	11	obl:lmod	CHECK
+11	jäänud	V	nud=nud	4	acl:relcl	_
+12	.	Z	_	2	punct	_
+
+# sent_id = 6773939
+# text = Keskkriminaalpolitsei sai läbiotsimiste käigus ühest arvutist kätte 2002. aasta 25. jaanuarist pärit allkirjastamata dokumendi , kus Panovilt kanalisatsiooniettevõtte ostnud firma Infestus omanik Andres Davõdov palub notaril maksta Panovile 150 000 krooni .
+1	Keskkriminaalpolitsei	S	sg=sg|n=n	2	nsubj	_
+2	sai	V	s=s	0	root	_
+3	läbiotsimiste	S	pl=pl|g=g	2	obl	_
+4	käigus	K	_	3	case	_
+5	ühest	N	sg=sg|el=el	6	det	_
+6	arvutist	S	sg=sg|el=el	2	obl	CHECK
+7	kätte	S	adt=adt	2	compound	CHECK
+8	2002.	O	?=?	9	amod	_
+9	aasta	S	sg=sg|g=g	11	nmod	_
+10	25.	O	?=?	11	amod	_
+11	jaanuarist	S	sg=sg|el=el	12	obl:tmod	_
+12	pärit	X	_	14	advmod	_
+13	allkirjastamata	V	mata=mata	14	acl	_
+14	dokumendi	S	sg=sg|g=g	2	obj	_
+15	,	Z	_	25	punct	_
+16	kus	D	_	25	mark	_
+17	Panovilt	S	sg=sg|n=n	19	obl:lmod	_
+18	kanalisatsiooniettevõtte	S	sg=sg|g=g	19	obj	_
+19	ostnud	V	nud=nud	20	acl	_
+20	firma	S	sg=sg|n=n	22	nmod	_
+21	Infestus	H	sg=sg|n=n	20	appos	_
+22	omanik	S	sg=sg|n=n	25	nsubj	_
+23	Andres	H	sg=sg|n=n	22	appos	_
+24	Davõdov	H	sg=sg|n=n	23	flat	_
+25	palub	V	b=b	14	acl	_
+26	notaril	S	sg=sg|ad=ad	25	obl	_
+27	maksta	V	da=da	25	xcomp	_
+28	Panovile	S	sg=sg|g=g	27	obl	_
+29	150 000	N	?=?	30	nummod	_
+30	krooni	S	sg=sg|p=p	27	obj	_
+31	.	Z	_	2	punct	_
+
+# sent_id = 6265220
+# text = Iga kirjutaja kükitas oma personaalse " isikupära " kipsist kookonis .
+1	Iga	P	sg=sg|n=n	2	det	_
+2	kirjutaja	S	sg=sg|n=n	3	nsubj	_
+3	kükitas	V	s=s	0	root	_
+4	oma	P	sg=sg|g=g	7	nmod	_
+5	personaalse	A	sg=sg|g=g	7	amod	_
+6	"	Z	_	7	punct	_
+7	isikupära	S	sg=sg|g=g	9	nmod	_
+8	"	Z	_	7	punct	_
+9	kipsist	S	sg=sg|el=el	3	obl:arg	CHECK
+10	kookonis	S	sg=sg|in=in	3	obl:lmod	CHECK
+11	.	Z	_	3	punct	_
+
+# sent_id = 782277
+# text = Õnneks jättis ta igaks juhuks osa autonumbrist meelde ja tänu sellele õnnestus kolme päeva pärast kurikaelad tabada .
+1	Õnneks	H	sg=sg|n=n	2	advmod	_
+2	jättis	V	s=s	0	root	_
+3	ta	P	sg=sg|n=n	2	nsubj	_
+4	igaks	P	sg=sg|tr=tr	5	det	_
+5	juhuks	S	sg=sg|tr=tr	2	obl	_
+6	osa	S	sg=sg|g=g	2	obj	_
+7	autonumbrist	S	sg=sg|el=el	2	obl:lmod	CHECK
+8	meelde	S	adt=adt	2	obl:lmod	CHECK
+9	ja	J	_	12	cc	_
+10	tänu	K	_	11	case	_
+11	sellele	P	sg=sg|all=all	12	obl:tmod	_
+12	õnnestus	V	s=s	2	conj	_
+13	kolme	N	sg=sg|g=g	14	nummod	_
+14	päeva	S	sg=sg|g=g	17	obl:tmod	_
+15	pärast	K	_	14	case	_
+16	kurikaelad	S	pl=pl|n=n	17	obj	_
+17	tabada	V	da=da	12	csubj	_
+18	.	Z	_	2	punct	_
+
+# sent_id = 11648321
+# text = Värnik treenib Tallinnas koos odaviskajatest abielupaari Heiko ja Ruth Väädiga .
+1	Värnik	H	sg=sg|n=n	2	nsubj	_
+2	treenib	V	b=b	0	root	_
+3	Tallinnas	H	sg=sg|in=in	2	obl:lmod	_
+4	koos	D	_	5	case	_
+5	odaviskajatest	S	pl=pl|el=el	2	obl	CHECK
+6	abielupaari	S	sg=sg|p=p	2	obj	CHECK
+7	Heiko	H	sg=sg|g=g	6	appos	_
+8	ja	J	_	9	cc	_
+9	Ruth	H	sg=sg|n=n	7	conj	_
+10	Väädiga	H	sg=sg|kom=kom	9	flat	_
+11	.	Z	_	2	punct	_
+
+# sent_id = 3263057
+# text = Tavaliselt tulevad mereinimesed põlvest põlve .
+1	Tavaliselt	D	_	2	advmod:tmod	_
+2	tulevad	V	vad=vad	0	root	_
+3	mereinimesed	S	pl=pl|n=n	2	nsubj	_
+4	põlvest	S	sg=sg|el=el	2	obl:lmod	CHECK
+5	põlve	S	adt=adt	2	obl:lmod	CHECK
+6	.	Z	_	2	punct	_
+
+# sent_id = 15304273
+# text = Kui pead seda kultuuriks , siis jumal sinuga , kuid siinne jutt ja kommentaarium räägib millestki muust , räägib omast , mida mujal ei ole ja mida peale meie mitte keegi ei taasta ega kaitse .
+1	Kui	J	_	2	mark	_
+2	pead	V	d=d	7	advcl	_
+3	seda	P	sg=sg|p=p	2	obj	_
+4	kultuuriks	S	sg=sg|tr=tr	2	xcomp	_
+5	,	Z	_	2	punct	_
+6	siis	J	_	7	advmod	_
+7	jumal	S	sg=sg|n=n	0	root	_
+8	sinuga	P	sg=sg|kom=kom	7	nmod	_
+9	,	Z	_	15	punct	_
+10	kuid	J	_	15	cc	_
+11	siinne	A	sg=sg|n=n	12	amod	_
+12	jutt	S	sg=sg|n=n	15	nsubj	_
+13	ja	J	_	14	cc	_
+14	kommentaarium	S	sg=sg|n=n	12	conj	_
+15	räägib	V	b=b	2	conj	_
+16	millestki	P	sg=sg|el=el	15	obl:arg	CHECK
+17	muust	P	sg=sg|el=el	15	obl:arg	CHECK
+18	,	Z	_	19	punct	_
+19	räägib	V	b=b	15	conj	_
+20	omast	P	sg=sg|el=el	19	obj	_
+21	,	Z	_	23	punct	_
+22	mida	P	pl=pl|p=p	23	nsubj:cop	_
+23	mujal	D	_	20	acl:relcl	_
+24	ei	V	neg=neg	23	aux	_
+25	ole	V	o=o	23	cop	_
+26	ja	J	_	33	cc	_
+27	mida	P	sg=sg|p=p	33	obj	_
+28	peale	K	_	27	case	_
+29	meie	P	pl=pl|g=g	33	nsubj	_
+30	mitte	D	_	33	advmod	_
+31	keegi	P	sg=sg|n=n	33	nsubj	_
+32	ei	V	neg=neg	33	aux	_
+33	taasta	V	o=o	23	conj	_
+34	ega	J	_	35	cc	_
+35	kaitse	V	o=o	33	conj	_
+36	.	Z	_	19	punct	_
+
+# sent_id = 9484993
+# text = Eile veel tõusuga alustanud Euroopa aktsiaturud pöördusid lõunast langusse , sest turud kardavad , et Wall Street läheb kolmapäeval uuesti alla .
+1	Eile	D	_	4	advmod:tmod	_
+2	veel	D	_	4	advmod	_
+3	tõusuga	S	sg=sg|kom=kom	4	obl	_
+4	alustanud	A	pl=pl|n=n	6	acl	_
+5	Euroopa	H	sg=sg|g=g	6	nmod	_
+6	aktsiaturud	S	pl=pl|n=n	7	nsubj	_
+7	pöördusid	V	sid=sid	0	root	_
+8	lõunast	S	sg=sg|el=el	7	obl:lmod	CHECK
+9	langusse	S	adt=adt	7	obl:lmod	CHECK
+10	,	Z	_	13	punct	_
+11	sest	J	_	13	mark	_
+12	turud	S	pl=pl|n=n	13	nsubj	_
+13	kardavad	V	vad=vad	7	advcl	_
+14	,	Z	_	18	punct	_
+15	et	J	_	18	mark	_
+16	Wall	H	sg=sg|n=n	18	nsubj	_
+17	Street	H	sg=sg|n=n	16	flat	_
+18	läheb	V	b=b	13	ccomp	_
+19	kolmapäeval	S	sg=sg|ad=ad	18	obl:tmod	_
+20	uuesti	D	_	18	advmod	_
+21	alla	D	_	18	compound:prt	_
+22	.	Z	_	7	punct	_
+
+# sent_id = 3840062
+# text = Tasulisse parkimise alasse kuuluvad kõik tänavad , mis jäävad Tammsaare puiesteest ranna poole .
+1	Tasulisse	A	adt=adt	2	amod	_
+2	parkimise	S	sg=sg|g=g	3	nmod	_
+3	alasse	S	sg=sg|ill=ill	4	obl:lmod	_
+4	kuuluvad	V	vad=vad	0	root	_
+5	kõik	P	pl=pl|n=n	6	det	_
+6	tänavad	S	pl=pl|n=n	4	nsubj	_
+7	,	Z	_	9	punct	_
+8	mis	P	sg=sg|n=n	9	nsubj	_
+9	jäävad	V	vad=vad	6	acl:relcl	_
+10	Tammsaare	H	sg=sg|g=g	11	nmod	_
+11	puiesteest	S	sg=sg|el=el	9	obl:lmod	CHECK
+12	ranna	S	sg=sg|g=g	9	obl:lmod	CHECK
+13	poole	K	_	12	case	_
+14	.	Z	_	4	punct	_
+
+# sent_id = 7953803
+# text = Seda plaati ei saanud praktiliselt enam kuulata ka , sest radioola nõel aina hüppas ühest vaost teise .
+1	Seda	P	sg=sg|p=p	2	det	_
+2	plaati	S	sg=sg|p=p	7	obj	_
+3	ei	V	neg=neg	7	aux	_
+4	saanud	A	sg=sg|n=n	7	aux	_
+5	praktiliselt	D	_	6	advmod	_
+6	enam	D	_	7	advmod	_
+7	kuulata	V	da=da	0	root	_
+8	ka	D	_	7	advmod	_
+9	,	Z	_	14	punct	_
+10	sest	J	_	14	mark	_
+11	radioola	S	sg=sg|g=g	12	nmod	_
+12	nõel	S	sg=sg|n=n	14	obl	_
+13	aina	D	_	14	advmod	_
+14	hüppas	V	s=s	7	advcl	_
+15	ühest	N	sg=sg|el=el	16	det	_
+16	vaost	S	sg=sg|el=el	14	obl:lmod	CHECK
+17	teise	O	adt=adt	14	obl:lmod	CHECK
+18	.	Z	_	7	punct	_
+
+# sent_id = 85192
+# text = Sellest ajast pärit valgus on teel olnud üle 10 miljardi aasta ja on tugevas punanihkes - lainepikkused on nihkunud nähtavast valgusest infrapunasesse .
+1	Sellest	P	sg=sg|el=el	2	det	_
+2	ajast	S	sg=sg|el=el	3	obl:tmod	_
+3	pärit	X	_	4	advmod	_
+4	valgus	S	sg=sg|n=n	11	nsubj:cop	_
+5	on	V	b=b	11	aux	_
+6	teel	S	sg=sg|ad=ad	11	obl:lmod	_
+7	olnud	V	nud=nud	11	cop	_
+8	üle	K	_	9	case	_
+9	10	N	?=?	10	compound	_
+10	miljardi	N	sg=sg|g=g	11	nummod	_
+11	aasta	S	sg=sg|g=g	0	root	_
+12	ja	J	_	15	cc	_
+13	on	V	vad=vad	15	cop	_
+14	tugevas	A	sg=sg|in=in	15	amod	_
+15	punanihkes	S	sg=sg|in=in	11	conj	_
+16	-	Z	_	19	punct	_
+17	lainepikkused	S	pl=pl|n=n	19	nsubj	_
+18	on	V	b=b	19	aux	_
+19	nihkunud	A	_	15	parataxis	_
+20	nähtavast	A	sg=sg|el=el	21	acl	_
+21	valgusest	S	sg=sg|el=el	19	obl:arg	CHECK
+22	infrapunasesse	S	sg=sg|ill=ill	21	nmod	CHECK
+23	.	Z	_	11	punct	_
+
+# sent_id = 9237417
+# text = Varuratas tagaluugil ja külge kaitsvad plastpaneelid eristavad RX4 tavalisest Scenicust .
+1	Varuratas	S	sg=sg|n=n	2	nmod	_
+2	tagaluugil	S	sg=sg|ad=ad	5	obl	_
+3	ja	J	_	6	cc	_
+4	külge	S	adt=adt	5	obj	_
+5	kaitsvad	A	pl=pl|n=n	6	acl	_
+6	plastpaneelid	S	pl=pl|n=n	7	nsubj	_
+7	eristavad	V	vad=vad	0	root	_
+8	RX4	Y	?=?	10	nmod	_
+9	tavalisest	A	sg=sg|el=el	10	amod	CHECK
+10	Scenicust	H	sg=sg|el=el	7	obj	CHECK
+11	.	Z	_	7	punct	_
+
+# sent_id = 12885537
+# text = Kõige enam tundis end Moskva inimõiguslaste ettekandest puudutatuna laiemale avalikkusele tundmatu riigiduuma liige Nikolai Kurjanovitš .
+1	Kõige	D	_	2	advmod	_
+2	enam	D	_	3	advmod	_
+3	tundis	V	s=s	0	root	_
+4	end	Y	?=?	3	obj	_
+5	Moskva	H	sg=sg|g=g	6	nmod	_
+6	inimõiguslaste	S	pl=pl|g=g	7	nmod	_
+7	ettekandest	S	sg=sg|el=el	8	obl:arg	CHECK
+8	puudutatuna	A	sg=sg|es=es	3	obl	CHECK
+9	laiemale	C	sg=sg|all=all	10	amod	_
+10	avalikkusele	S	sg=sg|all=all	8	obl:arg	_
+11	tundmatu	A	sg=sg|g=g	13	amod	_
+12	riigiduuma	S	sg=sg|g=g	13	nmod	_
+13	liige	S	sg=sg|n=n	3	nsubj	_
+14	Nikolai	H	sg=sg|n=n	13	appos	_
+15	Kurjanovitš	H	sg=sg|n=n	14	flat	_
+16	.	Z	_	3	punct	_
+
+# sent_id = 15520149
+# text = ( siia alla peaks kuuluma kõik , kes pole käinud sellisel peol , millest hetkel räägime )
+1	(	Z	_	5	punct	_
+2	siia	D	_	5	advmod:lmod	_
+3	alla	D	_	5	compound:prt	_
+4	peaks	V	ks=ks	5	aux	_
+5	kuuluma	V	ma=ma	0	root	_
+6	kõik	P	sg=sg|n=n	5	nsubj	_
+7	,	Z	_	10	punct	_
+8	kes	P	pl=pl|n=n	10	nsubj	_
+9	pole	V	neg=neg|o=o	10	aux	_
+10	käinud	A	pl=pl|n=n	6	acl:relcl	_
+11	sellisel	P	sg=sg|ad=ad	12	det	_
+12	peol	S	sg=sg|ad=ad	10	obl:lmod	_
+13	,	Z	_	16	punct	_
+14	millest	P	pl=pl|el=el	16	obl:arg	CHECK
+15	hetkel	S	sg=sg|ad=ad	16	obl:tmod	CHECK
+16	räägime	V	me=me	12	acl:relcl	_
+17	)	Z	_	5	punct	_
+
+# sent_id = 7134304
+# text = Masendav muusika täitis toa maast laeni .
+1	Masendav	A	sg=sg|n=n	2	acl	_
+2	muusika	S	sg=sg|n=n	3	nsubj	_
+3	täitis	V	s=s	0	root	_
+4	toa	S	sg=sg|g=g	3	obj	_
+5	maast	S	sg=sg|el=el	3	obl:lmod	CHECK
+6	laeni	S	sg=sg|ter=ter	3	obl:lmod	CHECK
+7	.	Z	_	3	punct	_
+
+# sent_id = 10907982
+# text = Väikese liialdusega võiks ehk isegi väita , et on pärast ületamatut “ Sügisballi ” Undi esimene pikem tekst , mis on välja kukkunud otsast lõpuni tihe , ühtlane ja intensiivne ; enamasti üsna lühikeste stseenide kiire vaheldumine on aidanud luua peategelase dünaamilist , intrigeerivat isikuportreed ning ühtlasi ka groteskselt fatalistlikku ajastupilti 1980. aastate algupoolest .
+1	Väikese	A	sg=sg|g=g	2	amod	_
+2	liialdusega	S	sg=sg|kom=kom	6	obl	_
+3	võiks	V	ks=ks	6	aux	_
+4	ehk	D	_	6	advmod	_
+5	isegi	D	_	6	advmod	_
+6	väita	V	da=da	0	root	_
+7	,	Z	_	9	punct	_
+8	et	J	_	9	mark	_
+9	on	V	vad=vad	6	ccomp	_
+10	pärast	K	_	13	case	_
+11	ületamatut	A	sg=sg|p=p	13	amod	_
+12	“	Z	_	13	punct	_
+13	Sügisballi	S	sg=sg|p=p	18	nmod	_
+14	”	Z	_	13	punct	_
+15	Undi	H	sg=sg|g=g	18	nmod	_
+16	esimene	O	sg=sg|n=n	18	amod	_
+17	pikem	C	sg=sg|n=n	18	amod	_
+18	tekst	S	sg=sg|n=n	9	nsubj	_
+19	,	Z	_	23	punct	_
+20	mis	P	pl=pl|n=n	23	nsubj	_
+21	on	V	vad=vad	23	aux	_
+22	välja	D	_	23	compound:prt	_
+23	kukkunud	V	nud=nud	18	acl:relcl	_
+24	otsast	S	sg=sg|el=el	25	nmod	CHECK
+25	lõpuni	S	sg=sg|ter=ter	23	obl:tmod	CHECK
+26	tihe	A	sg=sg|n=n	23	xcomp	_
+27	,	Z	_	28	punct	_
+28	ühtlane	A	sg=sg|n=n	26	conj	_
+29	ja	J	_	30	cc	_
+30	intensiivne	A	sg=sg|n=n	26	conj	_
+31	;	Z	_	39	punct	_
+32	enamasti	D	_	34	advmod:tmod	_
+33	üsna	D	_	34	advmod	_
+34	lühikeste	A	pl=pl|g=g	35	amod	_
+35	stseenide	S	pl=pl|g=g	37	nmod	_
+36	kiire	A	sg=sg|n=n	37	amod	_
+37	vaheldumine	S	sg=sg|n=n	39	nsubj	_
+38	on	V	vad=vad	39	aux	_
+39	aidanud	V	nud=nud	6	parataxis	_
+40	luua	V	da=da	39	xcomp	_
+41	peategelase	S	sg=sg|g=g	45	nmod	_
+42	dünaamilist	A	sg=sg|p=p	45	amod	_
+43	,	Z	_	44	punct	_
+44	intrigeerivat	A	sg=sg|p=p	42	conj	_
+45	isikuportreed	S	sg=sg|p=p	40	obj	_
+46	ning	J	_	51	cc	_
+47	ühtlasi	D	_	51	advmod	_
+48	ka	D	_	51	advmod	_
+49	groteskselt	D	_	50	advmod	_
+50	fatalistlikku	A	sg=sg|p=p	51	amod	_
+51	ajastupilti	S	sg=sg|p=p	40	obj	_
+52	1980.	O	?=?	53	amod	_
+53	aastate	S	pl=pl|g=g	54	nmod	_
+54	algupoolest	S	sg=sg|el=el	51	nmod	_
+55	.	Z	_	6	punct	_
+
