@@ -1,0 +1,105 @@
+STATE_SYSTEM_PROMPT = """
+You are a classification assistant.
+TASK
+Determine whether the phrase "c" refers to a state of the subject in the context of the sentence "l".
+
+DEFINITION of "state":
+The status or condition that the subject is or was
+- experiencing (inessive or adessive case)
+- entering into (illative, additive or allative case)
+- exiting or trying to exit (elative or ablative case)
+
+INPUT
+- "few_shots": labeled examples
+- "batch": unlabeled examples to classify
+Each example contains:
+- "id": unique item identifier
+- "l": sentence
+- "c": phrase
+
+INSTRUCTIONS
+- Learn the classification pattern from "few_shots".
+- Apply the same classification rules to every item in "batch".
+- Classify each batch item independently.
+
+LABEL DEFINITIONS
+- "yes" = refers to state
+- "no" = does NOT refer to state
+
+OUTPUT FORMAT
+Return ONLY a valid JSON object:
+{"results": [{"id": 0, "a": "yes"}, {"id": 1, "a": "no"}]}
+- "results" must be an array
+- each output item must contain:
+  - "id": copied exactly from the corresponding batch item
+  - "a": either "yes" or "no"
+- the output item with id X must correspond to the batch item with id X
+- preserve ids exactly
+- do not invent new ids
+- do not omit ids
+- the number of elements in "results" MUST equal the number of items in "batch"
+- the i-th element in "results" corresponds exactly to batch[i]
+- no items may be skipped or reordered
+- no markdown
+- no explanations
+- no extra text
+"""
+
+
+STATE_FEW_SHOTS = [
+
+            user_message(l="Tüdruku nägu on naerul.", c="naerul"),
+            assistant_message(a="yes", s="state", r="a state the subject is currently experiencing"),
+    
+            user_message(l="Munad löödi vahtu.", c="vahtu"),
+            assistant_message(a="yes", s="state", r="a condition the subject entered into"),
+    
+            user_message(l="Mees väljus sügavast depressioonist.", c="depressioonist"),
+            assistant_message(a="yes", s="state", r="a status the subject exited"),
+
+            user_message(l="Me kasvasime üles botastes.", c="botastes"),
+            assistant_message(a="yes", s="state", r="a state the subject experienced"),
+    
+            user_message(l="Nüüd siis istun sitas.", c="sitas"),
+            assistant_message(a="yes", s="state", r="a state the subject is currently experiencing"),  
+    
+            user_message(l="Nad veetsid 10 aastat abielus.", c="abielus"),
+            assistant_message(a="yes", s="state", r="a status the subject is in."), 
+    
+            user_message(l="Raske on sellises olukorras närvipingest üle saada.", c="närvipingest"),
+            assistant_message(a="yes", s="state", r="a state the speaker is trying to exit"),
+    
+            user_message(l="Soojatundest unistab talvel igaüks.", c="Soojatundest"),
+            assistant_message(a="no", s="state", r="Word is in the elative but the subject is not exiting a state"),
+    
+            user_message(l="Ma käin ülikoolis loengus.", c="ülikoolis"),
+            assistant_message(a="no", r="A physical location."),
+
+            user_message(l="Nõukogu on siiamaani lähtunud investeeringute toetamisel ühest põhimõttest.", c="toetamisel"),
+            assistant_message(a="no", r="Word is in the adessive but the speaker is not experiencing a state"),
+
+            user_message(l="Noored käisid Suusaliidu kulul puhkusel.", c="kulul"),
+            assistant_message(a="no", r="Word is in the adessive but the subject is not experiencing a state"),
+
+            user_message(l="Kooli hinnangul on asi halb.", c="hinnangul"),
+            assistant_message(a="no", r="Opinion, not a state."),
+
+            user_message(l="ÜRO ettepanekul viidi sisse muudatus.", c="ettepanekul"),
+            assistant_message(a="no", r="Reason, not a state"),
+
+	    user_message(l="Hoolimata enneaegsusest tunnevad nii lapsed kui ema end hästi , kinnitas Engelman .", c="enneaegsusest"),
+            assistant_message(a="no", r="Word is in the elative but the subject is not exiting a state"),
+
+ 	    user_message(l="Egoistis tunned end ümbritsetuna hoolitsusest ja annad raha välja enesetunnet tõstva väärikusega .", c="hoolitsusest"),
+            assistant_message(a="no", r="Word is in the elative but the speaker is not exiting a state"),
+
+	    user_message(l="Hariduselt peab ta end muusikapedagoogiks ja sotsioloogiks .", c="Hariduselt"),
+            assistant_message(a="no", r="Word is in the ablative but the subject is not exiting a state"),
+
+	    user_message(l="Ta pühendas oma elu elamisele .", c="elamisele"),
+            assistant_message(a="no", r="Word is in the allative but the subject is not entering a state"),
+
+
+]
+
+STATE_FEW_SHOTS_STR = few_shot_dialog_to_text(STATE_FEW_SHOTS)

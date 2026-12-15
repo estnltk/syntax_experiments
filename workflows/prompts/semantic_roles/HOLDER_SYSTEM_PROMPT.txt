@@ -10,11 +10,16 @@ someone or something that
 - gives something away
 - gets or receives something
 - is asked for something
-- experiences an event
 - feels something
 - is in some kind of state
+- experiences an event
 - the action is directed towards
 
+there word is NOT a holder if
+- it answers the questions where, when, where to, where from or how
+- it is NOT in the allative, ablative, or adessive case
+- it's direct syntactic head is a nominal
+ 
 INPUT
 - "few_shots": labeled examples
 - "batch": unlabeled examples to classify
@@ -52,7 +57,7 @@ Return ONLY a valid JSON object:
 """
 
 HOLDER_FEW_SHOTS = [
-            user_message(l="Maril on sõrmus sõrmes.",c="Maril"),
+            user_message(l="Maril on sõrmus sõrmes.", c="Maril"),
             assistant_message(a="yes", r="Mari has or owns something"),
     
             user_message(l="Aknal puudub üks klaas.", c="Aknal"),
@@ -73,7 +78,7 @@ HOLDER_FEW_SHOTS = [
             user_message(l="Hukkunu ema nõudis haiglalt miljon krooni.", c="haiglalt"),
             assistant_message(a="yes", r="haigla is asked for something"),
 
-	    user_message(l="Pangal juhtus õnnetus.",c="Pangal"),
+	    user_message(l="Pangal juhtus õnnetus.", c="Pangal"),
             assistant_message(a="yes", r="Pank experienced an event"),
     
             user_message(l="Talle piisab vähesest.", c="Talle"),
@@ -95,7 +100,7 @@ HOLDER_FEW_SHOTS = [
             assistant_message(a="no", r="Laev does not own the cars, they are temporarily aboard it."),
 	
 	    user_message(l="Ma läksin koosolekule.", c="koosolekule"),
-            assistant_message(a="no", r="Koosolek is a location the subject went to"),
+            assistant_message(a="no", r="Koosolek is where the subject went to"),
 
 	    user_message(l="Nõtkel sammul astub ta meie suunas ja peatub vee piiril.", c="sammul"),
             assistant_message(a="no", r="Answers the question how?"),
@@ -107,7 +112,13 @@ HOLDER_FEW_SHOTS = [
             assistant_message(a="no", r="Sülle is a location"),
 
 	    user_message(l="Kirjutasin lepingule alla ja läksin oma teed.", c="lepingule"),
-            assistant_message(a="no", r="Purely grammatical, answers the question where?"),
+            assistant_message(a="no", r="Purely grammatical"),
+
+	    user_message(l="See on kuulujutt, mis rajaneb valel.", c="valel"),
+            assistant_message(a="no", r="Purely grammatical"),
+
+	    user_message(l="Eraelus on inimesel õigus privaatsusele – ka kuulsal sportlasel.", c="privaatsusele"),
+            assistant_message(a="no", r="Syntactic head is a nominal")
 ]
 
 HOLDER_FEW_SHOTS_STR = few_shot_dialog_to_text(HOLDER_FEW_SHOTS)
