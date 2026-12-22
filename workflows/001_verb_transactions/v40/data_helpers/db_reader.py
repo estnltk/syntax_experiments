@@ -37,19 +37,21 @@ class DbReader(BaseReader):
             if os.path.isfile(pgpass_file):
                 fname = os.path.basename(pgpass_file).split('/')[-1]
                 config = read_config(fname, pgpass_file)
-                print(config["target_database"]["temporary"])
             else:
                 print("Could not find the specified configuration file.")
                 raise SystemExit
-            storage = PostgresStorage(host=config["target_database"]["host"],
+
+            print("sslmode:", config["target_database"]["sslmode"])
+            storage = PostgresStorage(
+                          host=config["target_database"]["host"],
                           port=config["target_database"]["port"],
                           dbname=config["target_database"]["database_name"],
                           user=config["target_database"]["username"],
                           password=config["target_database"]["password"],
                           schema=config["target_database"]["work_schema"], 
-                          role= config["target_database"]["role"], # "enc_2023_create", #
+                          role= config["target_database"]["role"], 
                           sslmode=config["target_database"]["sslmode"],
-                          temporary=config["target_database"]["temporary"],)
+                          temporary=config["target_database"].getboolean("temporary"))
 
         else:
             print("Please provide a .pgpass or .ini file.")
