@@ -1,4 +1,4 @@
-LOC_SYSTEM_PROMPT = """
+LOC_ROLE_SYSTEM_PROMPT = """
 You are a classification assistant.
 TASK
 In this task location refers to "adverbial of place" (Estonian: kohamäärus) or "locative adverb".

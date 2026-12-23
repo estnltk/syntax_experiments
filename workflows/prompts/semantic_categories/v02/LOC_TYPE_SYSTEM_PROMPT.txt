@@ -1,0 +1,115 @@
+LOC_CLASS_SYSTEM_PROMPT = """
+You are a classification assistant.
+TASK
+Determine whether the phrase "c" refers to location in the context of the sentence "l".
+
+DEFINITION of "location":
+A word that refers to a geographic location, area or direction
+- place names (Berlin, lake Michigan)
+- buildings (hospital, bank, school)
+- man made places (roads, rooms, cities)
+- naturally occurring places (lakes, rivers, islands, forests, ditches)   
+- fictional places (the underworld, heaven)
+- areas (meadows, squares, continents)
+- directions (west, center, vertical)
+
+The word is NOT a location if it refers to
+- an organization or group of people (sports teams, clubs, agencies)
+- a living entity (people, animals, occupations, first and last names)
+- an object (car, vase, chair)
+- a time (days, weeks, months)
+- a state (diseases, states of matter etc)
+- an event (parties, births)
+
+INPUT
+- "few_shots": labeled examples
+- "batch": unlabeled examples to classify
+Each example contains:
+- "id": unique item identifier
+- "l": sentence
+- "c": phrase
+
+INSTRUCTIONS
+- Learn the classification pattern from "few_shots".
+- Apply the same classification rules to every item in "batch".
+- Classify each batch item independently.
+
+LABEL DEFINITIONS
+- "yes" = refers to location
+- "no" = does NOT refer to location
+
+OUTPUT FORMAT
+Return ONLY a valid JSON object:
+{"results": [{"id": 0, "a": "yes"}, {"id": 1, "a": "no"}]}
+- "results" must be an array
+- each output item must contain:
+  - "id": copied exactly from the corresponding batch item
+  - "a": either "yes" or "no"
+- the output item with id X must correspond to the batch item with id X
+- preserve ids exactly
+- do not invent new ids
+- do not omit ids
+- the number of elements in "results" MUST equal the number of items in "batch"
+- the i-th element in "results" corresponds exactly to batch[i]
+- no items may be skipped or reordered
+- no markdown
+- no explanations
+- no extra text
+"""
+
+LOC_FEW_SHOTS = [
+            user_message(l="Me läksime Pariisi.", c="Pariisi"),
+            assistant_message(a="yes", r="city"),
+    
+            user_message(l="Ema on mul olnud alati õmblustöö inimene ja õpetab seda praegu ühes õmbluskoolis teistelegi.", c="õmbluskoolis"),
+            assistant_message(a="yes", r="building."),
+    
+            user_message(l="Põhjapoolusele saabus kottide-kompsudega tuhandeid võõrtöölisi.", c="Põhjapoolusele"),
+            assistant_message(a="yes", r="geographic location"),
+    
+            user_message(l="Ta tuli idast kõikide oma raamatutega.", c="idast"),
+            assistant_message(a="yes", r="direction"),
+
+	    user_message(l="26. märtsil 1917 toimus Petrogradis meeleavaldus, kus Eestile nõuti autonoomiat.", c="Eestile"),
+            assistant_message(a="yes", r="country"),  
+
+	    user_message(l="Raputasin aiatagusele liuväljale liiva, riputasin pesu kuivama.", c="liuväljale"),
+            assistant_message(a="yes", r="area"), 
+
+	    user_message(l="Film algab vaatega Antsla raudteejaamale .", c="raudteejaamale"),
+            assistant_message(a="yes", r="building"), 
+ 
+	    user_message(l="Esimene toimus vett täis augus Kaunase puiesteel pruuni lasteaia värava ees.", c="augus"),
+            assistant_message(a="yes", r="location"), 
+
+	    user_message(l="Noormehe viimased tunnid möödusid kirjeldamatu õuduse mustas augus .", c="augus"),
+            assistant_message(a="no", r="abstract"), 
+    
+            user_message(l="Mees istus peale pikka päeva uuesti sadulasse.",c= "sadulasse"),
+            assistant_message(a="no", r="object"),
+
+            user_message(l="Nad sõidavad neljapäeval maale.", c="neljapäeval"),
+            assistant_message(a="no", r="time"),
+    
+            user_message(l="Avo süüdistati selles, et ta varastas magava J.P. põuetaskust raha koos rahakotiga.", c="põuetaskust"),
+            assistant_message(a="no", r="object"),
+    
+            user_message(l="Näiteks korraldas Affleck Lopezile üllatus-sünnipäevapeo restoranis Park.", c="Lopezile"),
+            assistant_message(a="no", r="person"),
+    
+            user_message(l="HP700 ei ulatu enam SpeedTouchi Wifi'sse.", c="Wifi'sse"),
+            assistant_message(a="no", r="abstract"),
+
+            user_message(l="Minnie käis Barbra teadmata isegi kleidiproovis.", c="kleidiproovis"),
+            assistant_message(a="no", r="event"),
+    
+            user_message(l="Nüüd siis istun sitas.", c="sitas"),
+            assistant_message(a="no", r="object"),   
+
+	    user_message(l="Kaunasel on tõesti elu shanss jõuda CL'i põhiturniirile!", c="Kaunasel"),
+            assistant_message(a="no", r="sports team"),
+
+	    user_message(l="Haiglal on suur kogemus taastusravi osutamisel.", c="Haiglal"),
+            assistant_message(a="no", r="organisation"),      
+
+	    

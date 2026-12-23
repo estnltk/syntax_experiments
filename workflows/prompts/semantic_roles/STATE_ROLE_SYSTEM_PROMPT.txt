@@ -1,4 +1,4 @@
-STATE_SYSTEM_PROMPT = """
+STATE_ROLE_SYSTEM_PROMPT = """
 You are a classification assistant.
 TASK
 Determine whether the phrase "c" refers to a state of the subject in the context of the sentence "l".
